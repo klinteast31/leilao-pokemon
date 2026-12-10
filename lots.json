@@ -423,6 +423,19 @@
 "caption": "*🇺🇸 Dark Dragonair · Team Rocket Returns*\n🏷️ Condição: MP\n📉 Liga (R$): MP 80–63 · NM 95 · SP 87–66\n💰 Lance inicial: R$ 45"
 },
 {
+"n": 38,
+"t": "Mewtwo δ · Holon Phantoms",
+"s": "",
+"thumb": "",
+"f": [],
+"flag": "🇺🇸",
+"title": "Mewtwo δ · Holon Phantoms",
+"cond": "D+",
+"liga": "Não tem na Liga ❌",
+"lance": "R$ 900",
+"caption": "*🇺🇸 Mewtwo δ · Holon Phantoms*\n🏷️ Condição: D+\n📉 Liga (R$): Não tem na Liga ❌\n💰 Lance inicial: R$ 900"
+},
+{
 "n": 10,
 "t": "Meganium δ",
 "s": "EX Dragon Frontiers · 4/101 · Holo Rare",
@@ -538,6 +551,19 @@
 "caption": "*🇺🇸 Latios δ · Holon Phantoms*\n🏷️ Condição: SP\n📉 Liga (R$): SP 750 · NM 1.400\n💰 Lance inicial: R$ 650"
 },
 {
+"n": 39,
+"t": "Cradily ex · Team Magma vs Team Aqua",
+"s": "",
+"thumb": "",
+"f": [],
+"flag": "🇺🇸",
+"title": "Cradily ex · Team Magma vs Team Aqua",
+"cond": "SP+",
+"liga": "SP ❌ · MP 590",
+"lance": "R$ 750",
+"caption": "*🇺🇸 Cradily ex · Team Magma vs Team Aqua*\n🏷️ Condição: SP+\n📉 Liga (R$): SP ❌ · MP 590\n💰 Lance inicial: R$ 750"
+},
+{
 "n": 3,
 "t": "Zapdos ex",
 "s": "EX FireRed & LeafGreen · 116/112 · Secret Rare",
@@ -569,6 +595,32 @@
 "liga": "Não tem na Liga ❌",
 "lance": "R$ 650",
 "caption": "*🇺🇸 Rocket's Persian ex · Unseen Forces*\n🏷️ Condição: MP\n📉 Liga (R$): Não tem na Liga ❌\n💰 Lance inicial: R$ 650"
+},
+{
+"n": 40,
+"t": "Dragonite ex δ · 拡張パック",
+"s": "",
+"thumb": "",
+"f": [],
+"flag": "🇯🇵",
+"title": "Dragonite ex δ · 拡張パック",
+"cond": "NM",
+"liga": "Não tem na Liga ❌",
+"lance": "R$ 1.600",
+"caption": "*🇯🇵 Dragonite ex δ · 拡張パック*\n🏷️ Condição: NM\n📉 Liga (R$): Não tem na Liga ❌\n💰 Lance inicial: R$ 1.600"
+},
+{
+"n": 41,
+"t": "Tyranitar ex δ · ホロンの幻影",
+"s": "",
+"thumb": "",
+"f": [],
+"flag": "🇯🇵",
+"title": "Tyranitar ex δ · ホロンの幻影",
+"cond": "NM",
+"liga": "NM ❌",
+"lance": "R$ 190",
+"caption": "*🇯🇵 Tyranitar ex δ · ホロンの幻影*\n🏷️ Condição: NM\n📉 Liga (R$): NM ❌\n💰 Lance inicial: R$ 190"
 },
 {
 "n": 2,
