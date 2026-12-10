@@ -30,6 +30,9 @@ header p{margin:6px 0 0;color:var(--mute);max-width:62ch}
 .all{margin-top:12px;min-height:46px;padding:0 18px;border:0;border-radius:10px;background:var(--yel);color:#1a1400;font:700 16px Outfit,sans-serif}
 .all[disabled]{opacity:.55}
 #warn{display:none;margin:12px 0 0;padding:10px 12px;border-radius:10px;background:#3a2a07;color:#ffe9a8;font-size:14px}
+.prog{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px;font:600 15px Inter,sans-serif}
+.prog b{color:var(--wa)}
+.prog .ghost{min-height:38px;font-size:13px}
 #mall{font-size:13px;color:var(--mute);margin:6px 0 0;min-height:1em}
 </style>
 <header>
@@ -37,6 +40,7 @@ header p{margin:6px 0 0;color:var(--mute);max-width:62ch}
   <p>Toque no botão verde de uma carta para mandar todas as fotos dela no WhatsApp.</p>
   <button class="all" id="all" disabled>Preparando fotos…</button>
   <p id="mall"></p>
+  <div class="prog"><span id="cnt"></span><button id="reset" class="ghost">Limpar marcações</button></div>
   <p id="warn">Este navegador não deixa enviar fotos direto para outro app. Abra este link no Safari ou no Chrome do celular.</p>
 </header>
 
@@ -57,6 +61,14 @@ main{padding:14px max(4vw,14px) 40px;display:grid;gap:10px;grid-template-columns
 .send[disabled]{opacity:.55;cursor:progress}
 .send svg{width:19px;height:19px}
 .ghost{min-height:44px;padding:0 12px;border:1px solid #ffffff33;border-radius:10px;background:transparent;font-size:13px;font-weight:600}
+.lot.done{background:#132e2a;box-shadow:inset 0 0 0 2px var(--wa)}
+.lot.done .th img{opacity:.45}
+.lot.done h2,.lot.done .meta{opacity:.6}
+.tag{display:none;position:absolute;inset:auto 0 0 0;background:var(--wa);color:#04210f;font:800 11px Outfit,sans-serif;text-align:center;padding:3px 0}
+.lot.done .tag{display:block}
+.lot.done .th i{display:none}
+.undo{display:none;grid-column:1/-1;justify-self:start;min-height:36px;padding:0 10px;border:0;background:none;color:var(--mute);font-size:13px;text-decoration:underline}
+.lot.done .undo{display:block}
 .msg{grid-column:1/-1;font-size:12px;color:var(--mute);min-height:0}
 .msg:empty{display:none}
 .gal{grid-column:1/-1;display:none;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding-top:6px}
@@ -91,21 +103,41 @@ async function share(files,m){
 function card(l){
   const fotos=l.f.filter(f=>f.endsWith('.jpg')).length,vid=l.f.length>fotos;
   return `<article class="lot" id="lote-${l.n}">
-    <button class="th" data-gal="${l.n}" aria-label="Ver fotos de ${esc(l.title)}"><img src="thumb/${enc(l.thumb)}" alt="" loading="lazy"><i>${fotos}${vid?'+▶':''}</i></button>
+    <button class="th" data-gal="${l.n}" aria-label="Ver fotos de ${esc(l.title)}"><img src="thumb/${enc(l.thumb)}" alt="" loading="lazy"><i>${fotos}${vid?'+▶':''}</i><span class="tag">✓ ENVIADO</span></button>
     <h2>${esc(l.flag)} ${esc(l.title)}</h2>
     <div class="meta"><span class="cond">${esc(l.cond)}</span><span class="bid">Lance ${esc(l.lance)}</span><span class="liga">Liga: ${esc(l.liga)}</span></div>
     <div class="acts">
       <button class="send" data-n="${l.n}" disabled>${ICON}<span>Preparando…</span></button>
       <button class="ghost" data-copy="${l.n}">Copiar legenda</button>
     </div>
+    <button class="undo" data-undo="${l.n}">Desmarcar como enviado</button>
     <div class="msg" id="m${l.n}"></div>
     <div class="gal" id="g${l.n}"></div>
   </article>`;
 }
 
+const KEY='leilao-enviados';
+let sent=new Set();
+try{sent=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify([...sent]))}catch(e){}};
+
 fetch('lots.json').then(r=>r.json()).then(lots=>{
   const byN={};lots.forEach(l=>byN[l.n]=l);
   box.innerHTML=lots.map(card).join('');
+  const cnt=document.getElementById('cnt'),reset=document.getElementById('reset');
+  const paint=()=>{
+    let k=0;
+    for(const l of lots){const on=sent.has(l.title+'|'+l.n);if(on)k++;document.getElementById('lote-'+l.n).classList.toggle('done',on)}
+    cnt.innerHTML=`Enviados: <b>${k}</b> de ${lots.length}`;
+    reset.style.display=k?'':'none';
+  };
+  const mark=(l,on)=>{const id=l.title+'|'+l.n;on?sent.add(id):sent.delete(id);store();paint()};
+  paint();
+  let armed=false;
+  reset.addEventListener('click',()=>{
+    if(!armed){armed=true;reset.textContent='Toque de novo para limpar';setTimeout(()=>{armed=false;reset.textContent='Limpar marcações'},3000);return}
+    sent.clear();store();paint();armed=false;reset.textContent='Limpar marcações';
+  });
   const io=new IntersectionObserver(es=>es.forEach(e=>{
     if(!e.isIntersecting)return;io.unobserve(e.target);
     const n=+e.target.id.split('-')[1],b=box.querySelector(`.send[data-n="${n}"]`);
@@ -127,7 +159,10 @@ fetch('lots.json').then(r=>r.json()).then(lots=>{
       const l=byN[c.dataset.copy],m=document.getElementById('m'+l.n);
       try{await navigator.clipboard.writeText(l.caption);m.textContent='Legenda copiada. Cole no WhatsApp junto com as fotos.'}
       catch(e){m.textContent=l.caption}
+      mark(l,true);
     }
+    const u=ev.target.closest('[data-undo]');
+    if(u){mark(byN[u.dataset.undo],false);document.getElementById('m'+u.dataset.undo).textContent=''}
     if(g){
       const l=byN[g.dataset.gal],el=document.getElementById('g'+l.n);
       if(!el.innerHTML)el.innerHTML=l.f.map(f=>f.endsWith('.mp4')
