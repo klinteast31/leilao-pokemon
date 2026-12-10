@@ -1,5 +1,53 @@
 [
 {
+"n": 30,
+"t": "Feraligatr δ · Dragon Frontiers",
+"s": "",
+"thumb": "30_Feraligatr_Delta_Dragon_Frontiers_frente.jpg",
+"f": [
+"30_Feraligatr_Delta_Dragon_Frontiers_frente.jpg",
+"30_Feraligatr_Delta_Dragon_Frontiers_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Feraligatr δ · Dragon Frontiers",
+"cond": "SP",
+"liga": "SP ❌ · MP 300",
+"lance": "R$ 300",
+"caption": "*🇺🇸 Feraligatr δ · Dragon Frontiers*\n🏷️ Condição: SP\n📉 Liga (R$): SP ❌ · MP 300\n💰 Lance inicial: R$ 300"
+},
+{
+"n": 31,
+"t": "Typhlosion δ · Dragon Frontiers",
+"s": "",
+"thumb": "31_Typhlosion_Delta_Dragon_Frontiers_frente.jpg",
+"f": [
+"31_Typhlosion_Delta_Dragon_Frontiers_frente.jpg",
+"31_Typhlosion_Delta_Dragon_Frontiers_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Typhlosion δ · Dragon Frontiers",
+"cond": "SP",
+"liga": "SP ❌ · MP 250",
+"lance": "R$ 300",
+"caption": "*🇺🇸 Typhlosion δ · Dragon Frontiers*\n🏷️ Condição: SP\n📉 Liga (R$): SP ❌ · MP 250\n💰 Lance inicial: R$ 300"
+},
+{
+"n": 32,
+"t": "Vileplume δ · Holon Phantoms",
+"s": "",
+"thumb": "32_Vileplume_Delta_Holon_Phantoms_frente.jpg",
+"f": [
+"32_Vileplume_Delta_Holon_Phantoms_frente.jpg",
+"32_Vileplume_Delta_Holon_Phantoms_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Vileplume δ · Holon Phantoms",
+"cond": "SP+/NM",
+"liga": "SP 249",
+"lance": "R$ 300",
+"caption": "*🇺🇸 Vileplume δ · Holon Phantoms*\n🏷️ Condição: SP+/NM\n📉 Liga (R$): SP 249\n💰 Lance inicial: R$ 300"
+},
+{
 "n": 1,
 "t": "Ditto δ",
 "s": "EX Delta Species · 36/113 · Reverse Holo",
@@ -35,6 +83,276 @@
 "liga": "D 350–199 (possivelmente destruída)",
 "lance": "R$ 300",
 "caption": "*🇺🇸 Gengar · Legend Maker*\n🏷️ Condição: D+\n📉 Liga (R$): D 350–199 (possivelmente destruída)\n💰 Lance inicial: R$ 300"
+},
+{
+"n": 16,
+"t": "Regigigas LV.X · DP Black Star Promos",
+"s": "",
+"thumb": "16_Regigigas_LVX_DP30_frente.jpg",
+"f": [
+"16_Regigigas_LVX_DP30_frente.jpg",
+"16_Regigigas_LVX_DP30_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Regigigas LV.X · DP Black Star Promos",
+"cond": "SP",
+"liga": "SP ❌ · D 200–100 (possivelmente destruída)",
+"lance": "R$ 280",
+"caption": "*🇺🇸 Regigigas LV.X · DP Black Star Promos*\n🏷️ Condição: SP\n📉 Liga (R$): SP ❌ · D 200–100 (possivelmente destruída)\n💰 Lance inicial: R$ 280"
+},
+{
+"n": 15,
+"t": "Uxie LV.X · Legends Awakened",
+"s": "",
+"thumb": "15_Uxie_LVX_Legends_Awakened_frente.jpg",
+"f": [
+"15_Uxie_LVX_Legends_Awakened_frente.jpg",
+"15_Uxie_LVX_Legends_Awakened_verso.jpg",
+"15_Uxie_LVX_Legends_Awakened_video.mp4"
+],
+"flag": "🇺🇸",
+"title": "Uxie LV.X · Legends Awakened",
+"cond": "SP",
+"liga": "Não tem na Liga ❌",
+"lance": "R$ 900",
+"caption": "*🇺🇸 Uxie LV.X · Legends Awakened*\n🏷️ Condição: SP\n📉 Liga (R$): Não tem na Liga ❌\n💰 Lance inicial: R$ 900"
+},
+{
+"n": 14,
+"t": "Infernape LV.X · DP Black Star Promos",
+"s": "",
+"thumb": "14_Infernape_LVX_DP10_frente.jpg",
+"f": [
+"14_Infernape_LVX_DP10_frente.jpg",
+"14_Infernape_LVX_DP10_verso.jpg",
+"14_Infernape_LVX_DP10_verso_angulo.jpg",
+"14_Infernape_LVX_DP10_video.mp4"
+],
+"flag": "🇺🇸",
+"title": "Infernape LV.X · DP Black Star Promos",
+"cond": "SP",
+"liga": "SP ❌ · MP 400",
+"lance": "R$ 950",
+"caption": "*🇺🇸 Infernape LV.X · DP Black Star Promos*\n🏷️ Condição: SP\n📉 Liga (R$): SP ❌ · MP 400\n💰 Lance inicial: R$ 950"
+},
+{
+"n": 12,
+"t": "Typhlosion · HGSS Black Star Promos",
+"s": "",
+"thumb": "12_Typhlosion_HGSS09_frente.jpg",
+"f": [
+"12_Typhlosion_HGSS09_frente.jpg",
+"12_Typhlosion_HGSS09_frente_angulo.jpg",
+"12_Typhlosion_HGSS09_verso.jpg",
+"12_Typhlosion_HGSS09_video.mp4"
+],
+"flag": "🇺🇸",
+"title": "Typhlosion · HGSS Black Star Promos",
+"cond": "SP",
+"liga": "SP ❌ · D 1.800 (possivelmente destruída)",
+"lance": "R$ 1.500",
+"caption": "*🇺🇸 Typhlosion · HGSS Black Star Promos*\n🏷️ Condição: SP\n📉 Liga (R$): SP ❌ · D 1.800 (possivelmente destruída)\n💰 Lance inicial: R$ 1.500"
+},
+{
+"n": 22,
+"t": "Cacturne δ · Crystal Guardians · Reverse",
+"s": "",
+"thumb": "22_Cacturne_Delta_Crystal_Guardians_frente.jpg",
+"f": [
+"22_Cacturne_Delta_Crystal_Guardians_frente.jpg",
+"22_Cacturne_Delta_Crystal_Guardians_frente_angulo.jpg",
+"22_Cacturne_Delta_Crystal_Guardians_verso.jpg",
+"22_Cacturne_Delta_Crystal_Guardians_verso_angulo.jpg",
+"22_Cacturne_Delta_Crystal_Guardians_video.mp4"
+],
+"flag": "🇺🇸",
+"title": "Cacturne δ · Crystal Guardians · Reverse",
+"cond": "D+",
+"liga": "D ❌ · NM 400",
+"lance": "R$ 150",
+"caption": "*🇺🇸 Cacturne δ · Crystal Guardians · Reverse*\n🏷️ Condição: D+\n📉 Liga (R$): D ❌ · NM 400\n💰 Lance inicial: R$ 150"
+},
+{
+"n": 21,
+"t": "Cradily δ · Holon Phantoms · Reverse",
+"s": "",
+"thumb": "21_Cradily_Delta_Holon_Phantoms_frente.jpg",
+"f": [
+"21_Cradily_Delta_Holon_Phantoms_frente.jpg",
+"21_Cradily_Delta_Holon_Phantoms_frente_angulo.jpg",
+"21_Cradily_Delta_Holon_Phantoms_verso.jpg",
+"21_Cradily_Delta_Holon_Phantoms_video.mp4"
+],
+"flag": "🇺🇸",
+"title": "Cradily δ · Holon Phantoms · Reverse",
+"cond": "MP",
+"liga": "Não tem na Liga ❌",
+"lance": "R$ 250",
+"caption": "*🇺🇸 Cradily δ · Holon Phantoms · Reverse*\n🏷️ Condição: MP\n📉 Liga (R$): Não tem na Liga ❌\n💰 Lance inicial: R$ 250"
+},
+{
+"n": 18,
+"t": "Lileep δ · Holon Phantoms · Reverse",
+"s": "",
+"thumb": "18_Lileep_Delta_Holon_Phantoms_frente.jpg",
+"f": [
+"18_Lileep_Delta_Holon_Phantoms_frente.jpg",
+"18_Lileep_Delta_Holon_Phantoms_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Lileep δ · Holon Phantoms · Reverse",
+"cond": "SP",
+"liga": "SP 200–188",
+"lance": "R$ 150",
+"caption": "*🇺🇸 Lileep δ · Holon Phantoms · Reverse*\n🏷️ Condição: SP\n📉 Liga (R$): SP 200–188\n💰 Lance inicial: R$ 150"
+},
+{
+"n": 19,
+"t": "Trapinch δ · Dragon Frontiers · Reverse",
+"s": "",
+"thumb": "19_Trapinch_Delta_Dragon_Frontiers_frente.jpg",
+"f": [
+"19_Trapinch_Delta_Dragon_Frontiers_frente.jpg",
+"19_Trapinch_Delta_Dragon_Frontiers_frente_angulo.jpg",
+"19_Trapinch_Delta_Dragon_Frontiers_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Trapinch δ · Dragon Frontiers · Reverse",
+"cond": "SP",
+"liga": "SP 115",
+"lance": "R$ 85",
+"caption": "*🇺🇸 Trapinch δ · Dragon Frontiers · Reverse*\n🏷️ Condição: SP\n📉 Liga (R$): SP 115\n💰 Lance inicial: R$ 85"
+},
+{
+"n": 20,
+"t": "Swellow δ · Dragon Frontiers · Reverse",
+"s": "",
+"thumb": "20_Swellow_Delta_Dragon_Frontiers_frente.jpg",
+"f": [
+"20_Swellow_Delta_Dragon_Frontiers_frente.jpg",
+"20_Swellow_Delta_Dragon_Frontiers_frente_angulo.jpg",
+"20_Swellow_Delta_Dragon_Frontiers_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Swellow δ · Dragon Frontiers · Reverse",
+"cond": "NM",
+"liga": "NM ❌ · D 60–52 (possivelmente destruída)",
+"lance": "R$ 250",
+"caption": "*🇺🇸 Swellow δ · Dragon Frontiers · Reverse*\n🏷️ Condição: NM\n📉 Liga (R$): NM ❌ · D 60–52 (possivelmente destruída)\n💰 Lance inicial: R$ 250"
+},
+{
+"n": 29,
+"t": "Espeon G LV.53 · Rising Rivals · Reverse",
+"s": "",
+"thumb": "29_Espeon_GL_Rising_Rivals_frente.jpg",
+"f": [
+"29_Espeon_GL_Rising_Rivals_frente.jpg",
+"29_Espeon_GL_Rising_Rivals_frente_angulo.jpg",
+"29_Espeon_GL_Rising_Rivals_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Espeon G LV.53 · Rising Rivals · Reverse",
+"cond": "MP",
+"liga": "MP ❌ · D 75 (possivelmente destruída)",
+"lance": "R$ 400",
+"caption": "*🇺🇸 Espeon G LV.53 · Rising Rivals · Reverse*\n🏷️ Condição: MP\n📉 Liga (R$): MP ❌ · D 75 (possivelmente destruída)\n💰 Lance inicial: R$ 400"
+},
+{
+"n": 28,
+"t": "Lugia · Unseen Forces",
+"s": "",
+"thumb": "28_Lugia_Unseen_Forces_frente.jpg",
+"f": [
+"28_Lugia_Unseen_Forces_frente.jpg",
+"28_Lugia_Unseen_Forces_frente_angulo.jpg",
+"28_Lugia_Unseen_Forces_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Lugia · Unseen Forces",
+"cond": "MP",
+"liga": "Não tem na Liga ❌",
+"lance": "R$ 300",
+"caption": "*🇺🇸 Lugia · Unseen Forces*\n🏷️ Condição: MP\n📉 Liga (R$): Não tem na Liga ❌\n💰 Lance inicial: R$ 300"
+},
+{
+"n": 27,
+"t": "Eevee · Sandstorm",
+"s": "",
+"thumb": "27_Eevee_frente.jpg",
+"f": [
+"27_Eevee_frente.jpg",
+"27_Eevee_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Eevee · Sandstorm",
+"cond": "MP",
+"liga": "MP 50 · NM 83 · SP 100–70 · HP 60",
+"lance": "R$ 35",
+"caption": "*🇺🇸 Eevee · Sandstorm*\n🏷️ Condição: MP\n📉 Liga (R$): MP 50 · NM 83 · SP 100–70 · HP 60\n💰 Lance inicial: R$ 35"
+},
+{
+"n": 26,
+"t": "Gengar LV.43 · Stormfront",
+"s": "",
+"thumb": "26_Gengar_LV43_Stormfront_frente.jpg",
+"f": [
+"26_Gengar_LV43_Stormfront_frente.jpg",
+"26_Gengar_LV43_Stormfront_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Gengar LV.43 · Stormfront",
+"cond": "MP+",
+"liga": "MP 190 · SP 300–299 · HP 200",
+"lance": "R$ 150",
+"caption": "*🇺🇸 Gengar LV.43 · Stormfront*\n🏷️ Condição: MP+\n📉 Liga (R$): MP 190 · SP 300–299 · HP 200\n💰 Lance inicial: R$ 150"
+},
+{
+"n": 24,
+"t": "Dark Marowak · Team Rocket Returns",
+"s": "",
+"thumb": "24_Dark_Marowak_Team_Rocket_Returns_frente.jpg",
+"f": [
+"24_Dark_Marowak_Team_Rocket_Returns_frente.jpg",
+"24_Dark_Marowak_Team_Rocket_Returns_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Dark Marowak · Team Rocket Returns",
+"cond": "HP",
+"liga": "HP ❌ · D 56–33 (possivelmente destruída)",
+"lance": "R$ 50",
+"caption": "*🇺🇸 Dark Marowak · Team Rocket Returns*\n🏷️ Condição: HP\n📉 Liga (R$): HP ❌ · D 56–33 (possivelmente destruída)\n💰 Lance inicial: R$ 50"
+},
+{
+"n": 25,
+"t": "Dark Gyarados · Team Rocket Returns",
+"s": "",
+"thumb": "25_Dark_Gyarados_Team_Rocket_Returns_frente.jpg",
+"f": [
+"25_Dark_Gyarados_Team_Rocket_Returns_frente.jpg",
+"25_Dark_Gyarados_Team_Rocket_Returns_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Dark Gyarados · Team Rocket Returns",
+"cond": "D",
+"liga": "D ❌ · SP 247–186",
+"lance": "R$ 70",
+"caption": "*🇺🇸 Dark Gyarados · Team Rocket Returns*\n🏷️ Condição: D\n📉 Liga (R$): D ❌ · SP 247–186\n💰 Lance inicial: R$ 70"
+},
+{
+"n": 23,
+"t": "Dark Dragonair · Team Rocket Returns",
+"s": "",
+"thumb": "23_Dark_Dragonair_Team_Rocket_Returns_frente.jpg",
+"f": [
+"23_Dark_Dragonair_Team_Rocket_Returns_frente.jpg",
+"23_Dark_Dragonair_Team_Rocket_Returns_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Dark Dragonair · Team Rocket Returns",
+"cond": "MP",
+"liga": "MP 80–63 · NM 95 · SP 87–66",
+"lance": "R$ 45",
+"caption": "*🇺🇸 Dark Dragonair · Team Rocket Returns*\n🏷️ Condição: MP\n📉 Liga (R$): MP 80–63 · NM 95 · SP 87–66\n💰 Lance inicial: R$ 45"
 },
 {
 "n": 10,
@@ -184,5 +502,40 @@
 "liga": "MP 300–280 · D 180–144 (possivelmente destruída)",
 "lance": "R$ 550",
 "caption": "*🇺🇸 Skarmory ex · Power Keepers*\n🏷️ Condição: SP\n📉 Liga (R$): MP 300–280 · D 180–144 (possivelmente destruída)\n💰 Lance inicial: R$ 550"
+},
+{
+"n": 13,
+"t": "Tyranitar ex · POP Series 1",
+"s": "",
+"thumb": "13_Tyranitar_ex_POP1_frente.jpg",
+"f": [
+"13_Tyranitar_ex_POP1_frente.jpg",
+"13_Tyranitar_ex_POP1_verso.jpg",
+"13_Tyranitar_ex_POP1_video.mp4"
+],
+"flag": "🇺🇸",
+"title": "Tyranitar ex · POP Series 1",
+"cond": "SP",
+"liga": "SP ❌ · D 200 (possivelmente destruída)",
+"lance": "R$ 550",
+"caption": "*🇺🇸 Tyranitar ex · POP Series 1*\n🏷️ Condição: SP\n📉 Liga (R$): SP ❌ · D 200 (possivelmente destruída)\n💰 Lance inicial: R$ 550"
+},
+{
+"n": 17,
+"t": "Scizor ex · Unseen Forces",
+"s": "",
+"thumb": "17_Scizor_ex_Unseen_Forces_frente.jpg",
+"f": [
+"17_Scizor_ex_Unseen_Forces_frente.jpg",
+"17_Scizor_ex_Unseen_Forces_frente_angulo.jpg",
+"17_Scizor_ex_Unseen_Forces_verso.jpg",
+"17_Scizor_ex_Unseen_Forces_video.mp4"
+],
+"flag": "🇺🇸",
+"title": "Scizor ex · Unseen Forces",
+"cond": "D",
+"liga": "D 530 (possivelmente destruída)",
+"lance": "R$ 400",
+"caption": "*🇺🇸 Scizor ex · Unseen Forces*\n🏷️ Condição: D\n📉 Liga (R$): D 530 (possivelmente destruída)\n💰 Lance inicial: R$ 400"
 }
 ]
