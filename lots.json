@@ -1,5 +1,23 @@
 [
 {
+"n": 33,
+"t": "Marowak δ · Delta Species · Reverse",
+"s": "",
+"thumb": "33_Marowak_Delta_Delta_Species_frente.jpg",
+"f": [
+"33_Marowak_Delta_Delta_Species_frente.jpg",
+"33_Marowak_Delta_Delta_Species_frente_2.jpg",
+"33_Marowak_Delta_Delta_Species_verso.jpg",
+"33_Marowak_Delta_Delta_Species_video.mp4"
+],
+"flag": "🇺🇸",
+"title": "Marowak δ · Delta Species · Reverse",
+"cond": "D+",
+"liga": "D 130–125 (possivelmente destruída)",
+"lance": "R$ 300",
+"caption": "*🇺🇸 Marowak δ · Delta Species · Reverse*\n🏷️ Condição: D+\n📉 Liga (R$): D 130–125 (possivelmente destruída)\n💰 Lance inicial: R$ 300"
+},
+{
 "n": 30,
 "t": "Feraligatr δ · Dragon Frontiers",
 "s": "",
@@ -189,6 +207,56 @@
 "liga": "Não tem na Liga ❌",
 "lance": "R$ 250",
 "caption": "*🇺🇸 Cradily δ · Holon Phantoms · Reverse*\n🏷️ Condição: MP\n📉 Liga (R$): Não tem na Liga ❌\n💰 Lance inicial: R$ 250"
+},
+{
+"n": 35,
+"t": "Shellder δ · Dragon Frontiers · Reverse",
+"s": "",
+"thumb": "35_Shellder_Delta_Dragon_Frontiers_frente.jpg",
+"f": [
+"35_Shellder_Delta_Dragon_Frontiers_frente.jpg",
+"35_Shellder_Delta_Dragon_Frontiers_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Shellder δ · Dragon Frontiers · Reverse",
+"cond": "SP",
+"liga": "Não tem na Liga ❌",
+"lance": "R$ 150",
+"caption": "*🇺🇸 Shellder δ · Dragon Frontiers · Reverse*\n🏷️ Condição: SP\n📉 Liga (R$): Não tem na Liga ❌\n💰 Lance inicial: R$ 150"
+},
+{
+"n": 36,
+"t": "Cloyster δ · Dragon Frontiers",
+"s": "",
+"thumb": "36_Cloyster_Delta_Dragon_Frontiers_frente.jpg",
+"f": [
+"36_Cloyster_Delta_Dragon_Frontiers_frente.jpg",
+"36_Cloyster_Delta_Dragon_Frontiers_frente_angulo.jpg",
+"36_Cloyster_Delta_Dragon_Frontiers_verso.jpg",
+"36_Cloyster_Delta_Dragon_Frontiers_verso_angulo.jpg"
+],
+"flag": "🇺🇸",
+"title": "Cloyster δ · Dragon Frontiers",
+"cond": "HP",
+"liga": "D 75",
+"lance": "R$ 100",
+"caption": "*🇺🇸 Cloyster δ · Dragon Frontiers*\n🏷️ Condição: HP\n📉 Liga (R$): D 75\n💰 Lance inicial: R$ 100"
+},
+{
+"n": 37,
+"t": "Vibrava δ · Dragon Frontiers",
+"s": "",
+"thumb": "37_Vibrava_Delta_Dragon_Frontiers_frente.jpg",
+"f": [
+"37_Vibrava_Delta_Dragon_Frontiers_frente.jpg",
+"37_Vibrava_Delta_Dragon_Frontiers_verso.jpg"
+],
+"flag": "🇺🇸",
+"title": "Vibrava δ · Dragon Frontiers",
+"cond": "MP",
+"liga": "MP 130",
+"lance": "R$ 100",
+"caption": "*🇺🇸 Vibrava δ · Dragon Frontiers*\n🏷️ Condição: MP\n📉 Liga (R$): MP 130\n💰 Lance inicial: R$ 100"
 },
 {
 "n": 18,
@@ -403,6 +471,23 @@
 "liga": "Não tem na Liga ❌",
 "lance": "R$ 120",
 "caption": "*🇯🇵 Ludicolo δ · Crystal Guardians*\n🏷️ Condição: SP\n📉 Liga (R$): Não tem na Liga ❌\n💰 Lance inicial: R$ 120"
+},
+{
+"n": 34,
+"t": "Pinsir δ · Dragon Frontiers · Reverse",
+"s": "",
+"thumb": "34_Pinsir_Delta_Dragon_Frontiers_frente.jpg",
+"f": [
+"34_Pinsir_Delta_Dragon_Frontiers_frente.jpg",
+"34_Pinsir_Delta_Dragon_Frontiers_verso.jpg",
+"34_Pinsir_Delta_Dragon_Frontiers_video.mp4"
+],
+"flag": "🇺🇸",
+"title": "Pinsir δ · Dragon Frontiers · Reverse",
+"cond": "MP",
+"liga": "MP ❌ · D 50 (possivelmente destruída)",
+"lance": "R$ 200",
+"caption": "*🇺🇸 Pinsir δ · Dragon Frontiers · Reverse*\n🏷️ Condição: MP\n📉 Liga (R$): MP ❌ · D 50 (possivelmente destruída)\n💰 Lance inicial: R$ 200"
 },
 {
 "n": 5,
