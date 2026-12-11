@@ -70,6 +70,7 @@ main{padding:14px max(4vw,14px) 40px;display:grid;gap:10px;grid-template-columns
 .lot.done .th i{display:none}
 .undo{display:none;grid-column:1/-1;justify-self:start;min-height:36px;padding:0 10px;border:0;background:none;color:var(--mute);font-size:13px;text-decoration:underline}
 .lot.done .undo{display:block}
+.empty{grid-column:1/-1;color:var(--mute);text-align:center;padding:40px 0}
 .msg{grid-column:1/-1;font-size:12px;color:var(--mute);min-height:0}
 .msg:empty{display:none}
 .gal{grid-column:1/-1;display:none;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding-top:6px}
@@ -117,14 +118,14 @@ function card(l){
   </article>`;
 }
 
-const KEY='leilao-enviados';
+const KEY='leilao-enviados'+(location.pathname.replace(/\/(index\.html)?$/,'')||'');
 let sent=new Set();
 try{sent=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify([...sent]))}catch(e){}};
 
 fetch('lots.json').then(r=>r.json()).then(lots=>{
   const byN={};lots.forEach(l=>byN[l.n]=l);
-  box.innerHTML=lots.map(card).join('');
+  box.innerHTML=lots.length?lots.map(card).join(''):'<p class="empty">Nenhum item ainda. Os lotes aparecem aqui assim que forem adicionados.</p>';
   const cnt=document.getElementById('cnt'),reset=document.getElementById('reset');
   const paint=()=>{
     let k=0;
@@ -149,6 +150,7 @@ fetch('lots.json').then(r=>r.json()).then(lots=>{
 
   const allBtn=document.getElementById('all'),mall=document.getElementById('mall');
   const withPics=lots.filter(l=>l.thumb);
+  if(!withPics.length)allBtn.style.display='none';
   const allFiles=Promise.all(withPics.map(l=>asFile(l.thumb)));
   allFiles.then(()=>{allBtn.disabled=false;allBtn.textContent=`Enviar a frente das ${withPics.length} cartas`})
     .catch(()=>{mall.textContent='Não consegui carregar as fotos. Recarregue a página.'});

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leilão 2 · cartas Pokémon</title>
+<meta name="description" content="Lotes do leilão de cartas Pokémon da era EX, com condição, preço na Liga e lance inicial. Um botão por carta envia todas as fotos dela para o WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ferramenta de bolso do vendedor, rápida de ler
+   IDEA: a lista de lotes de um catálogo de leilão, uma linha por carta
+   PICTURE: miniaturas pequenas das cartas, muitas por tela
+   COLOUR: azul-noite do verso das cartas, amarelo da borda EX, verde WhatsApp nos botões
+   TYPE: Outfit nos títulos e no lance, Inter no resto. LAYOUT: lista compacta, 1 a 3 colunas */
+:root{color-scheme:dark;--bg:#0f1a3a;--panel:#17244d;--ink:#f3f5ff;--mute:#a9b4d8;--yel:#f7c83a;--wa:#25d366;--wad:#128c4a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2{font-family:Outfit,system-ui,sans-serif;margin:0;line-height:1.1;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:20px max(4vw,14px) 14px;border-bottom:3px solid var(--yel);background:linear-gradient(180deg,#1b2d63,var(--bg))}
+header h1{font-size:clamp(26px,6vw,38px);font-weight:800}
+header p{margin:6px 0 0;color:var(--mute);max-width:62ch}
+.all{margin-top:12px;min-height:46px;padding:0 18px;border:0;border-radius:10px;background:var(--yel);color:#1a1400;font:700 16px Outfit,sans-serif}
+.all[disabled]{opacity:.55}
+#warn{display:none;margin:12px 0 0;padding:10px 12px;border-radius:10px;background:#3a2a07;color:#ffe9a8;font-size:14px}
+.prog{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px;font:600 15px Inter,sans-serif}
+.prog b{color:var(--wa)}
+.prog .ghost{min-height:38px;font-size:13px}
+#mall{font-size:13px;color:var(--mute);margin:6px 0 0;min-height:1em}
+</style>
+<header>
+  <h1>Leilão 2 · cartas Pokémon</h1>
+  <p>Toque no botão verde de uma carta para mandar todas as fotos dela no WhatsApp.</p>
+  <button class="all" id="all" disabled>Preparando fotos…</button>
+  <p id="mall"></p>
+  <div class="prog"><span id="cnt"></span><button id="reset" class="ghost">Limpar marcações</button></div>
+  <p id="warn">Este navegador não deixa enviar fotos direto para outro app. Abra este link no Safari ou no Chrome do celular.</p>
+</header>
+
+<style>
+main{padding:14px max(4vw,14px) 40px;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));max-width:1240px;margin:0 auto}
+.lot{background:var(--panel);border-radius:12px;padding:10px;display:grid;grid-template-columns:64px 1fr;gap:4px 12px;align-items:start}
+.th{grid-row:span 2;position:relative;width:64px;height:89px;border-radius:6px;overflow:hidden;background:#0a1230;border:0;padding:0}
+.nophoto{display:grid;place-items:center;border:1px dashed #ffffff40;color:var(--mute);font:600 11px Inter,sans-serif;text-align:center}
+.th img{width:100%;height:100%;object-fit:cover}
+.th i{position:absolute;bottom:3px;right:3px;background:#000b;color:#fff;font:600 11px Inter,sans-serif;font-style:normal;padding:1px 5px;border-radius:6px}
+.lot h2{font-size:16px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:13px;color:var(--mute);margin-top:3px}
+.cond{background:#ffffff1a;color:var(--ink);padding:1px 7px;border-radius:6px;font-weight:600}
+.liga{display:block;width:100%}
+.bid{font:800 17px Outfit,sans-serif;color:var(--yel);white-space:nowrap}
+.acts{grid-column:1/-1;display:flex;gap:8px;margin-top:6px}
+.send{flex:1;min-height:44px;border:0;border-radius:10px;background:var(--wa);color:#04210f;font:700 15px Outfit,sans-serif;display:flex;align-items:center;justify-content:center;gap:8px}
+.send:active{background:var(--wad)}
+.send[disabled]{opacity:.55;cursor:progress}
+.send svg{width:19px;height:19px}
+.ghost{min-height:44px;padding:0 12px;border:1px solid #ffffff33;border-radius:10px;background:transparent;font-size:13px;font-weight:600}
+.lot.done{background:#132e2a;box-shadow:inset 0 0 0 2px var(--wa)}
+.lot.done .th img{opacity:.45}
+.lot.done h2,.lot.done .meta{opacity:.6}
+.tag{display:none;position:absolute;inset:auto 0 0 0;background:var(--wa);color:#04210f;font:800 11px Outfit,sans-serif;text-align:center;padding:3px 0}
+.lot.done .tag{display:block}
+.lot.done .th i{display:none}
+.undo{display:none;grid-column:1/-1;justify-self:start;min-height:36px;padding:0 10px;border:0;background:none;color:var(--mute);font-size:13px;text-decoration:underline}
+.lot.done .undo{display:block}
+.empty{grid-column:1/-1;color:var(--mute);text-align:center;padding:40px 0}
+.msg{grid-column:1/-1;font-size:12px;color:var(--mute);min-height:0}
+.msg:empty{display:none}
+.gal{grid-column:1/-1;display:none;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding-top:6px}
+.gal.on{display:flex}
+.gal img,.gal video{height:150px;border-radius:8px;scroll-snap-align:start;flex:none}
+</style>
+<main id="lots" aria-live="polite"></main>
+
+<script>
+{
+const ICON='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const enc=f=>encodeURIComponent(f);
+const box=document.getElementById('lots');
+const cache={};
+const canFiles=!!(navigator.canShare&&navigator.canShare({files:[new File(['x'],'t.jpg',{type:'image/jpeg'})]}));
+if(!canFiles)document.getElementById('warn').style.display='block';
+
+const asFile=async f=>{
+  const r=await fetch('img/'+enc(f));
+  if(!r.ok)throw new Error(f);
+  return new File([await r.blob()],f,{type:f.endsWith('.mp4')?'video/mp4':'image/jpeg'});
+};
+const prep=l=>cache[l.n]||(cache[l.n]=Promise.all(l.f.map(asFile)));
+
+async function share(files,m){
+  if(!canFiles){m.textContent='Abra este link no Safari ou Chrome do celular para enviar.';return}
+  try{await navigator.share({files});m.textContent='Escolha o WhatsApp e o contato ou grupo.'}
+  catch(e){m.textContent=e.name==='AbortError'?'':'O envio não abriu. Toque de novo.'}
+}
+
+function card(l){
+  const fotos=l.f.filter(f=>f.endsWith('.jpg')).length,vid=l.f.length>fotos;
+  return `<article class="lot" id="lote-${l.n}">
+    ${l.thumb?`<button class="th" data-gal="${l.n}" aria-label="Ver fotos de ${esc(l.title)}"><img src="thumb/${enc(l.thumb)}" alt="" loading="lazy"><i>${fotos}${vid?'+▶':''}</i><span class="tag">✓ ENVIADO</span></button>`:`<div class="th nophoto" aria-hidden="true"><span>Sem foto</span><span class="tag">✓ ENVIADO</span></div>`}
+    <h2>${esc(l.flag)} ${esc(l.title)}</h2>
+    <div class="meta"><span class="cond">${esc(l.cond)}</span><span class="bid">Lance ${esc(l.lance)}</span><span class="liga">Liga: ${esc(l.liga)}</span></div>
+    <div class="acts">
+      <button class="send" data-n="${l.n}" disabled>${ICON}<span>${l.f.length?'Preparando…':'Sem fotos ainda'}</span></button>
+      <button class="ghost" data-copy="${l.n}">Copiar legenda</button>
+    </div>
+    <button class="undo" data-undo="${l.n}">Desmarcar como enviado</button>
+    <div class="msg" id="m${l.n}"></div>
+    <div class="gal" id="g${l.n}"></div>
+  </article>`;
+}
+
+const KEY='leilao-enviados'+(location.pathname.replace(/\/(index\.html)?$/,'')||'');
+let sent=new Set();
+try{sent=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify([...sent]))}catch(e){}};
+
+fetch('lots.json').then(r=>r.json()).then(lots=>{
+  const byN={};lots.forEach(l=>byN[l.n]=l);
+  box.innerHTML=lots.length?lots.map(card).join(''):'<p class="empty">Nenhum item ainda. Os lotes aparecem aqui assim que forem adicionados.</p>';
+  const cnt=document.getElementById('cnt'),reset=document.getElementById('reset');
+  const paint=()=>{
+    let k=0;
+    for(const l of lots){const on=sent.has(l.title+'|'+l.n);if(on)k++;document.getElementById('lote-'+l.n).classList.toggle('done',on)}
+    cnt.innerHTML=`Enviados: <b>${k}</b> de ${lots.length}`;
+    reset.style.display=k?'':'none';
+  };
+  const mark=(l,on)=>{const id=l.title+'|'+l.n;on?sent.add(id):sent.delete(id);store();paint()};
+  paint();
+  let armed=false;
+  reset.addEventListener('click',()=>{
+    if(!armed){armed=true;reset.textContent='Toque de novo para limpar';setTimeout(()=>{armed=false;reset.textContent='Limpar marcações'},3000);return}
+    sent.clear();store();paint();armed=false;reset.textContent='Limpar marcações';
+  });
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return;io.unobserve(e.target);
+    const n=+e.target.id.split('-')[1];if(!byN[n].f.length)return;const b=box.querySelector(`.send[data-n="${n}"]`);
+    prep(byN[n]).then(()=>{b.disabled=false;b.querySelector('span').textContent='Enviar no WhatsApp'})
+      .catch(()=>{document.getElementById('m'+n).textContent='Não consegui carregar as fotos. Recarregue a página.'});
+  }),{rootMargin:'300px'});
+  box.querySelectorAll('.lot').forEach(a=>io.observe(a));
+
+  const allBtn=document.getElementById('all'),mall=document.getElementById('mall');
+  const withPics=lots.filter(l=>l.thumb);
+  if(!withPics.length)allBtn.style.display='none';
+  const allFiles=Promise.all(withPics.map(l=>asFile(l.thumb)));
+  allFiles.then(()=>{allBtn.disabled=false;allBtn.textContent=`Enviar a frente das ${withPics.length} cartas`})
+    .catch(()=>{mall.textContent='Não consegui carregar as fotos. Recarregue a página.'});
+  allBtn.addEventListener('click',async()=>share(await allFiles,mall));
+
+  box.addEventListener('click',async ev=>{
+    const s=ev.target.closest('.send'),c=ev.target.closest('[data-copy]'),g=ev.target.closest('[data-gal]');
+    if(s){const l=byN[s.dataset.n];share(await cache[l.n],document.getElementById('m'+l.n))}
+    if(c){
+      const l=byN[c.dataset.copy],m=document.getElementById('m'+l.n);
+      try{await navigator.clipboard.writeText(l.caption);m.textContent='Legenda copiada. Cole no WhatsApp junto com as fotos.'}
+      catch(e){m.textContent=l.caption}
+      mark(l,true);
+    }
+    const u=ev.target.closest('[data-undo]');
+    if(u){mark(byN[u.dataset.undo],false);document.getElementById('m'+u.dataset.undo).textContent=''}
+    if(g){
+      const l=byN[g.dataset.gal],el=document.getElementById('g'+l.n);
+      if(!el.innerHTML)el.innerHTML=l.f.map(f=>f.endsWith('.mp4')
+        ?`<video src="img/${enc(f)}" controls playsinline preload="metadata"></video>`
+        :`<a href="img/${enc(f)}"><img src="img/${enc(f)}" alt="" loading="lazy"></a>`).join('');
+      el.classList.toggle('on');
+    }
+  });
+});
+}
+</script>
+</body>
+</html>
