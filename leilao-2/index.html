@@ -107,7 +107,7 @@ function card(l){
   return `<article class="lot" id="lote-${l.n}">
     ${l.thumb?`<button class="th" data-gal="${l.n}" aria-label="Ver fotos de ${esc(l.title)}"><img src="thumb/${enc(l.thumb)}" alt="" loading="lazy"><i>${fotos}${vid?'+▶':''}</i><span class="tag">✓ ENVIADO</span></button>`:`<div class="th nophoto" aria-hidden="true"><span>Sem foto</span><span class="tag">✓ ENVIADO</span></div>`}
     <h2>${esc(l.flag)} ${esc(l.title)}</h2>
-    <div class="meta"><span class="cond">${esc(l.cond)}</span><span class="bid">Lance ${esc(l.lance)}</span><span class="liga">Liga: ${esc(l.liga)}</span></div>
+    <div class="meta"><span class="cond">${esc(l.cond)}</span><span class="bid">Lance ${esc(l.lance)}</span>${l.liga?`<span class="liga">Liga: ${esc(l.liga)}</span>`:''}</div>
     <div class="acts">
       <button class="send" data-n="${l.n}" disabled>${ICON}<span>${l.f.length?'Preparando…':'Sem fotos ainda'}</span></button>
       <button class="ghost" data-copy="${l.n}">Copiar legenda</button>
