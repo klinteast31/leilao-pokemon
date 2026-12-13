@@ -7,22 +7,23 @@
 <meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0f1a3a;--panel:#17244d;--ink:#f3f5ff;--mute:#a9b4d8;--yel:#f7c83a}
+:root{color-scheme:dark;--bg:#24124a;--panel:#34206b;--ink:#fbf4ff;--mute:#c6b5e6;--yel:#ff5fa8}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#1b2d63,var(--bg) 60%);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;padding:20px}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#4a2391,var(--bg) 60%);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;padding:20px}
 form{width:min(100%,360px);background:var(--panel);border-radius:18px;padding:26px 22px;border-top:4px solid var(--yel)}
 h1{font:800 28px/1.1 Outfit,sans-serif;margin:0 0 6px}
 p{margin:0 0 18px;color:var(--mute);font-size:14px}
 label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
-input{width:100%;min-height:48px;border-radius:12px;border:1px solid #ffffff33;background:#0a1230;color:var(--ink);font:16px Inter,sans-serif;padding:0 14px}
+input{width:100%;min-height:48px;border-radius:12px;border:1px solid #ffffff33;background:#1a0c38;color:var(--ink);font:16px Inter,sans-serif;padding:0 14px}
 input:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
-button{margin-top:14px;width:100%;min-height:50px;border:0;border-radius:12px;background:var(--yel);color:#1a1400;font:800 17px Outfit,sans-serif;cursor:pointer}
+button{margin-top:14px;width:100%;min-height:50px;border:0;border-radius:12px;background:linear-gradient(180deg,#ffa1cf,#ff5fa8);color:#2a0a24;font:800 17px Outfit,sans-serif;cursor:pointer}
 .err{display:none;margin-top:12px;color:#ffb4b4;font-size:14px}
 a{display:block;margin-top:16px;text-align:center;color:var(--mute);font-size:14px}
 </style>
 </head>
 <body>
 <form method="post" action="/login/">
+  <img src="/logo.png" alt="The EX Factory" style="height:60px;display:block;margin:0 auto 14px">
   <h1>Área do admin</h1>
   <p>Digite a senha para ver os catálogos, o estoque e os envios.</p>
   <label for="senha">Senha</label>
