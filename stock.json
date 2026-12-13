@@ -1,0 +1,1100 @@
+[
+{
+"id": "leilao-1-33",
+"name": "Marowak δ",
+"set": "Delta Species",
+"tags": [
+"Reverse"
+],
+"cond": "D+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 300",
+"thumb": "admin/leilao-1/thumb/33_Marowak_Delta_Delta_Species_frente.jpg",
+"media": [
+"admin/leilao-1/img/33_Marowak_Delta_Delta_Species_frente.jpg",
+"admin/leilao-1/img/33_Marowak_Delta_Delta_Species_frente_2.jpg",
+"admin/leilao-1/img/33_Marowak_Delta_Delta_Species_verso.jpg",
+"admin/leilao-1/img/33_Marowak_Delta_Delta_Species_video.mp4"
+]
+},
+{
+"id": "leilao-1-30",
+"name": "Feraligatr δ",
+"set": "Dragon Frontiers",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 300",
+"thumb": "admin/leilao-1/thumb/30_Feraligatr_Delta_Dragon_Frontiers_frente.jpg",
+"media": [
+"admin/leilao-1/img/30_Feraligatr_Delta_Dragon_Frontiers_frente.jpg",
+"admin/leilao-1/img/30_Feraligatr_Delta_Dragon_Frontiers_verso.jpg"
+]
+},
+{
+"id": "leilao-1-31",
+"name": "Typhlosion δ",
+"set": "Dragon Frontiers",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 300",
+"thumb": "admin/leilao-1/thumb/31_Typhlosion_Delta_Dragon_Frontiers_frente.jpg",
+"media": [
+"admin/leilao-1/img/31_Typhlosion_Delta_Dragon_Frontiers_frente.jpg",
+"admin/leilao-1/img/31_Typhlosion_Delta_Dragon_Frontiers_verso.jpg"
+]
+},
+{
+"id": "leilao-1-32",
+"name": "Vileplume δ",
+"set": "Holon Phantoms",
+"tags": [],
+"cond": "SP+/NM",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 300",
+"thumb": "admin/leilao-1/thumb/32_Vileplume_Delta_Holon_Phantoms_frente.jpg",
+"media": [
+"admin/leilao-1/img/32_Vileplume_Delta_Holon_Phantoms_frente.jpg",
+"admin/leilao-1/img/32_Vileplume_Delta_Holon_Phantoms_verso.jpg"
+]
+},
+{
+"id": "leilao-1-1",
+"name": "Ditto",
+"set": "Delta Species",
+"tags": [
+"Reverse"
+],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 1.500",
+"thumb": "admin/leilao-1/thumb/01_Ditto_Delta_Species_36-113_frente.jpg",
+"media": [
+"admin/leilao-1/img/01_Ditto_Delta_Species_36-113_frente.jpg",
+"admin/leilao-1/img/01_Ditto_Delta_Species_36-113_frente_2.jpg",
+"admin/leilao-1/img/01_Ditto_Delta_Species_36-113_verso.jpg",
+"admin/leilao-1/img/01_Ditto_Delta_Species_36-113_verso_angulo.jpg"
+]
+},
+{
+"id": "leilao-1-8",
+"name": "Gengar",
+"set": "Legend Maker",
+"tags": [],
+"cond": "D+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 300",
+"thumb": "admin/leilao-1/thumb/08_Gengar_Legend_Maker_5-92_frente.jpg",
+"media": [
+"admin/leilao-1/img/08_Gengar_Legend_Maker_5-92_frente.jpg",
+"admin/leilao-1/img/08_Gengar_Legend_Maker_5-92_frente_angulo.jpg",
+"admin/leilao-1/img/08_Gengar_Legend_Maker_5-92_frente_angulo_2.jpg",
+"admin/leilao-1/img/08_Gengar_Legend_Maker_5-92_verso.jpg",
+"admin/leilao-1/img/08_Gengar_Legend_Maker_5-92_video.mp4"
+]
+},
+{
+"id": "leilao-1-16",
+"name": "Regigigas LV.X",
+"set": "DP Black Star Promos",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 280",
+"thumb": "admin/leilao-1/thumb/16_Regigigas_LVX_DP30_frente.jpg",
+"media": [
+"admin/leilao-1/img/16_Regigigas_LVX_DP30_frente.jpg",
+"admin/leilao-1/img/16_Regigigas_LVX_DP30_verso.jpg"
+]
+},
+{
+"id": "leilao-1-15",
+"name": "Uxie LV.X",
+"set": "Legends Awakened",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 900",
+"thumb": "admin/leilao-1/thumb/15_Uxie_LVX_Legends_Awakened_frente.jpg",
+"media": [
+"admin/leilao-1/img/15_Uxie_LVX_Legends_Awakened_frente.jpg",
+"admin/leilao-1/img/15_Uxie_LVX_Legends_Awakened_verso.jpg",
+"admin/leilao-1/img/15_Uxie_LVX_Legends_Awakened_video.mp4"
+]
+},
+{
+"id": "leilao-1-14",
+"name": "Infernape LV.X",
+"set": "DP Black Star Promos",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 950",
+"thumb": "admin/leilao-1/thumb/14_Infernape_LVX_DP10_frente.jpg",
+"media": [
+"admin/leilao-1/img/14_Infernape_LVX_DP10_frente.jpg",
+"admin/leilao-1/img/14_Infernape_LVX_DP10_verso.jpg",
+"admin/leilao-1/img/14_Infernape_LVX_DP10_verso_angulo.jpg",
+"admin/leilao-1/img/14_Infernape_LVX_DP10_video.mp4"
+]
+},
+{
+"id": "leilao-1-12",
+"name": "Typhlosion",
+"set": "HGSS Black Star Promos",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 1.500",
+"thumb": "admin/leilao-1/thumb/12_Typhlosion_HGSS09_frente.jpg",
+"media": [
+"admin/leilao-1/img/12_Typhlosion_HGSS09_frente.jpg",
+"admin/leilao-1/img/12_Typhlosion_HGSS09_frente_angulo.jpg",
+"admin/leilao-1/img/12_Typhlosion_HGSS09_verso.jpg",
+"admin/leilao-1/img/12_Typhlosion_HGSS09_video.mp4"
+]
+},
+{
+"id": "leilao-1-22",
+"name": "Cacturne δ",
+"set": "Crystal Guardians",
+"tags": [
+"Reverse"
+],
+"cond": "D+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 150",
+"thumb": "admin/leilao-1/thumb/22_Cacturne_Delta_Crystal_Guardians_frente.jpg",
+"media": [
+"admin/leilao-1/img/22_Cacturne_Delta_Crystal_Guardians_frente.jpg",
+"admin/leilao-1/img/22_Cacturne_Delta_Crystal_Guardians_frente_angulo.jpg",
+"admin/leilao-1/img/22_Cacturne_Delta_Crystal_Guardians_verso.jpg",
+"admin/leilao-1/img/22_Cacturne_Delta_Crystal_Guardians_verso_angulo.jpg",
+"admin/leilao-1/img/22_Cacturne_Delta_Crystal_Guardians_video.mp4"
+]
+},
+{
+"id": "leilao-1-21",
+"name": "Cradily δ",
+"set": "Holon Phantoms",
+"tags": [
+"Reverse"
+],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 250",
+"thumb": "admin/leilao-1/thumb/21_Cradily_Delta_Holon_Phantoms_frente.jpg",
+"media": [
+"admin/leilao-1/img/21_Cradily_Delta_Holon_Phantoms_frente.jpg",
+"admin/leilao-1/img/21_Cradily_Delta_Holon_Phantoms_frente_angulo.jpg",
+"admin/leilao-1/img/21_Cradily_Delta_Holon_Phantoms_verso.jpg",
+"admin/leilao-1/img/21_Cradily_Delta_Holon_Phantoms_video.mp4"
+]
+},
+{
+"id": "leilao-1-35",
+"name": "Shellder δ",
+"set": "Dragon Frontiers",
+"tags": [
+"Reverse"
+],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 150",
+"thumb": "admin/leilao-1/thumb/35_Shellder_Delta_Dragon_Frontiers_frente.jpg",
+"media": [
+"admin/leilao-1/img/35_Shellder_Delta_Dragon_Frontiers_frente.jpg",
+"admin/leilao-1/img/35_Shellder_Delta_Dragon_Frontiers_verso.jpg"
+]
+},
+{
+"id": "leilao-1-36",
+"name": "Cloyster δ",
+"set": "Dragon Frontiers",
+"tags": [],
+"cond": "HP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 100",
+"thumb": "admin/leilao-1/thumb/36_Cloyster_Delta_Dragon_Frontiers_frente.jpg",
+"media": [
+"admin/leilao-1/img/36_Cloyster_Delta_Dragon_Frontiers_frente.jpg",
+"admin/leilao-1/img/36_Cloyster_Delta_Dragon_Frontiers_frente_angulo.jpg",
+"admin/leilao-1/img/36_Cloyster_Delta_Dragon_Frontiers_verso.jpg",
+"admin/leilao-1/img/36_Cloyster_Delta_Dragon_Frontiers_verso_angulo.jpg"
+]
+},
+{
+"id": "leilao-1-37",
+"name": "Vibrava δ",
+"set": "Dragon Frontiers",
+"tags": [],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 100",
+"thumb": "admin/leilao-1/thumb/37_Vibrava_Delta_Dragon_Frontiers_frente.jpg",
+"media": [
+"admin/leilao-1/img/37_Vibrava_Delta_Dragon_Frontiers_frente.jpg",
+"admin/leilao-1/img/37_Vibrava_Delta_Dragon_Frontiers_verso.jpg"
+]
+},
+{
+"id": "leilao-1-18",
+"name": "Lileep δ",
+"set": "Holon Phantoms",
+"tags": [
+"Reverse"
+],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 150",
+"thumb": "admin/leilao-1/thumb/18_Lileep_Delta_Holon_Phantoms_frente.jpg",
+"media": [
+"admin/leilao-1/img/18_Lileep_Delta_Holon_Phantoms_frente.jpg",
+"admin/leilao-1/img/18_Lileep_Delta_Holon_Phantoms_verso.jpg"
+]
+},
+{
+"id": "leilao-1-19",
+"name": "Trapinch δ",
+"set": "Dragon Frontiers",
+"tags": [
+"Reverse"
+],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 85",
+"thumb": "admin/leilao-1/thumb/19_Trapinch_Delta_Dragon_Frontiers_frente.jpg",
+"media": [
+"admin/leilao-1/img/19_Trapinch_Delta_Dragon_Frontiers_frente.jpg",
+"admin/leilao-1/img/19_Trapinch_Delta_Dragon_Frontiers_frente_angulo.jpg",
+"admin/leilao-1/img/19_Trapinch_Delta_Dragon_Frontiers_verso.jpg"
+]
+},
+{
+"id": "leilao-1-20",
+"name": "Swellow δ",
+"set": "Dragon Frontiers",
+"tags": [
+"Reverse"
+],
+"cond": "NM",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 250",
+"thumb": "admin/leilao-1/thumb/20_Swellow_Delta_Dragon_Frontiers_frente.jpg",
+"media": [
+"admin/leilao-1/img/20_Swellow_Delta_Dragon_Frontiers_frente.jpg",
+"admin/leilao-1/img/20_Swellow_Delta_Dragon_Frontiers_frente_angulo.jpg",
+"admin/leilao-1/img/20_Swellow_Delta_Dragon_Frontiers_verso.jpg"
+]
+},
+{
+"id": "leilao-1-29",
+"name": "Espeon G LV.53",
+"set": "Rising Rivals",
+"tags": [
+"Reverse"
+],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 400",
+"thumb": "admin/leilao-1/thumb/29_Espeon_GL_Rising_Rivals_frente.jpg",
+"media": [
+"admin/leilao-1/img/29_Espeon_GL_Rising_Rivals_frente.jpg",
+"admin/leilao-1/img/29_Espeon_GL_Rising_Rivals_frente_angulo.jpg",
+"admin/leilao-1/img/29_Espeon_GL_Rising_Rivals_verso.jpg"
+]
+},
+{
+"id": "leilao-1-28",
+"name": "Lugia",
+"set": "Unseen Forces",
+"tags": [],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 300",
+"thumb": "admin/leilao-1/thumb/28_Lugia_Unseen_Forces_frente.jpg",
+"media": [
+"admin/leilao-1/img/28_Lugia_Unseen_Forces_frente.jpg",
+"admin/leilao-1/img/28_Lugia_Unseen_Forces_frente_angulo.jpg",
+"admin/leilao-1/img/28_Lugia_Unseen_Forces_verso.jpg"
+]
+},
+{
+"id": "leilao-1-27",
+"name": "Eevee",
+"set": "Sandstorm",
+"tags": [],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 35",
+"thumb": "admin/leilao-1/thumb/27_Eevee_frente.jpg",
+"media": [
+"admin/leilao-1/img/27_Eevee_frente.jpg",
+"admin/leilao-1/img/27_Eevee_verso.jpg"
+]
+},
+{
+"id": "leilao-1-26",
+"name": "Gengar LV.43",
+"set": "Stormfront",
+"tags": [],
+"cond": "MP+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 150",
+"thumb": "admin/leilao-1/thumb/26_Gengar_LV43_Stormfront_frente.jpg",
+"media": [
+"admin/leilao-1/img/26_Gengar_LV43_Stormfront_frente.jpg",
+"admin/leilao-1/img/26_Gengar_LV43_Stormfront_verso.jpg"
+]
+},
+{
+"id": "leilao-1-24",
+"name": "Dark Marowak",
+"set": "Team Rocket Returns",
+"tags": [],
+"cond": "HP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 50",
+"thumb": "admin/leilao-1/thumb/24_Dark_Marowak_Team_Rocket_Returns_frente.jpg",
+"media": [
+"admin/leilao-1/img/24_Dark_Marowak_Team_Rocket_Returns_frente.jpg",
+"admin/leilao-1/img/24_Dark_Marowak_Team_Rocket_Returns_verso.jpg"
+]
+},
+{
+"id": "leilao-1-25",
+"name": "Dark Gyarados",
+"set": "Team Rocket Returns",
+"tags": [],
+"cond": "D",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 70",
+"thumb": "admin/leilao-1/thumb/25_Dark_Gyarados_Team_Rocket_Returns_frente.jpg",
+"media": [
+"admin/leilao-1/img/25_Dark_Gyarados_Team_Rocket_Returns_frente.jpg",
+"admin/leilao-1/img/25_Dark_Gyarados_Team_Rocket_Returns_verso.jpg"
+]
+},
+{
+"id": "leilao-1-23",
+"name": "Dark Dragonair",
+"set": "Team Rocket Returns",
+"tags": [],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 45",
+"thumb": "admin/leilao-1/thumb/23_Dark_Dragonair_Team_Rocket_Returns_frente.jpg",
+"media": [
+"admin/leilao-1/img/23_Dark_Dragonair_Team_Rocket_Returns_frente.jpg",
+"admin/leilao-1/img/23_Dark_Dragonair_Team_Rocket_Returns_verso.jpg"
+]
+},
+{
+"id": "leilao-1-38",
+"name": "Mewtwo δ",
+"set": "Holon Phantoms",
+"tags": [],
+"cond": "D+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 900",
+"thumb": "",
+"media": []
+},
+{
+"id": "leilao-1-10",
+"name": "Meganium δ",
+"set": "Dragon Frontiers",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 260",
+"thumb": "admin/leilao-1/thumb/10_Meganium_Delta_Dragon_Frontiers_4-101_frente.jpg",
+"media": [
+"admin/leilao-1/img/10_Meganium_Delta_Dragon_Frontiers_4-101_frente.jpg",
+"admin/leilao-1/img/10_Meganium_Delta_Dragon_Frontiers_4-101_verso.jpg"
+]
+},
+{
+"id": "leilao-1-7",
+"name": "Salamence δ",
+"set": "Delta Species",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 260",
+"thumb": "admin/leilao-1/thumb/07_Salamence_Delta_Species_14-113_frente.jpg",
+"media": [
+"admin/leilao-1/img/07_Salamence_Delta_Species_14-113_frente.jpg",
+"admin/leilao-1/img/07_Salamence_Delta_Species_14-113_verso.jpg"
+]
+},
+{
+"id": "leilao-1-9",
+"name": "Ludicolo δ",
+"set": "Crystal Guardians",
+"tags": [],
+"cond": "SP",
+"lang": "Japonês",
+"flag": "🇯🇵",
+"price": "R$ 120",
+"thumb": "admin/leilao-1/thumb/09_Ludicolo_Delta_Miracle_Crystal_JP_1ED_014-075_frente.jpg",
+"media": [
+"admin/leilao-1/img/09_Ludicolo_Delta_Miracle_Crystal_JP_1ED_014-075_frente.jpg",
+"admin/leilao-1/img/09_Ludicolo_Delta_Miracle_Crystal_JP_1ED_014-075_frente_angulo.jpg",
+"admin/leilao-1/img/09_Ludicolo_Delta_Miracle_Crystal_JP_1ED_014-075_frente_angulo_2.jpg",
+"admin/leilao-1/img/09_Ludicolo_Delta_Miracle_Crystal_JP_1ED_014-075_verso.jpg"
+]
+},
+{
+"id": "leilao-1-34",
+"name": "Pinsir δ",
+"set": "Dragon Frontiers",
+"tags": [
+"Reverse"
+],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 200",
+"thumb": "admin/leilao-1/thumb/34_Pinsir_Delta_Dragon_Frontiers_frente.jpg",
+"media": [
+"admin/leilao-1/img/34_Pinsir_Delta_Dragon_Frontiers_frente.jpg",
+"admin/leilao-1/img/34_Pinsir_Delta_Dragon_Frontiers_verso.jpg",
+"admin/leilao-1/img/34_Pinsir_Delta_Dragon_Frontiers_video.mp4"
+]
+},
+{
+"id": "leilao-1-5",
+"name": "Deoxys",
+"set": "Holon Phantoms",
+"tags": [],
+"cond": "MP+/SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 550",
+"thumb": "admin/leilao-1/thumb/05_Deoxys_Delta_Holon_Phantoms_4-110_frente.jpg",
+"media": [
+"admin/leilao-1/img/05_Deoxys_Delta_Holon_Phantoms_4-110_frente.jpg",
+"admin/leilao-1/img/05_Deoxys_Delta_Holon_Phantoms_4-110_verso.jpg"
+]
+},
+{
+"id": "leilao-1-6",
+"name": "Deoxys",
+"set": "Holon Phantoms",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 700",
+"thumb": "admin/leilao-1/thumb/06_Deoxys_Delta_Holon_Phantoms_6-110_frente.jpg",
+"media": [
+"admin/leilao-1/img/06_Deoxys_Delta_Holon_Phantoms_6-110_frente.jpg",
+"admin/leilao-1/img/06_Deoxys_Delta_Holon_Phantoms_6-110_verso.jpg"
+]
+},
+{
+"id": "leilao-1-11",
+"name": "Latios δ",
+"set": "Holon Phantoms",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 650",
+"thumb": "admin/leilao-1/thumb/11_Latios_Delta_Holon_Phantoms_12-110_frente.jpg",
+"media": [
+"admin/leilao-1/img/11_Latios_Delta_Holon_Phantoms_12-110_frente.jpg",
+"admin/leilao-1/img/11_Latios_Delta_Holon_Phantoms_12-110_verso.jpg"
+]
+},
+{
+"id": "leilao-1-39",
+"name": "Cradily ex",
+"set": "Team Magma vs Team Aqua",
+"tags": [],
+"cond": "SP+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 750",
+"thumb": "",
+"media": []
+},
+{
+"id": "leilao-1-3",
+"name": "Zapdos ex",
+"set": "FireRed & LeafGreen",
+"tags": [],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 1.250",
+"thumb": "admin/leilao-1/thumb/03_Zapdos_ex_FireRed_LeafGreen_116-112_frente.jpg",
+"media": [
+"admin/leilao-1/img/03_Zapdos_ex_FireRed_LeafGreen_116-112_frente.jpg",
+"admin/leilao-1/img/03_Zapdos_ex_FireRed_LeafGreen_116-112_verso.jpg"
+]
+},
+{
+"id": "leilao-1-4",
+"name": "Rocket's Persian ex",
+"set": "Unseen Forces",
+"tags": [],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 650",
+"thumb": "admin/leilao-1/thumb/04_Rockets_Persian_ex_Unseen_Forces_116-115_frente.jpg",
+"media": [
+"admin/leilao-1/img/04_Rockets_Persian_ex_Unseen_Forces_116-115_frente.jpg",
+"admin/leilao-1/img/04_Rockets_Persian_ex_Unseen_Forces_116-115_frente_2.jpg",
+"admin/leilao-1/img/04_Rockets_Persian_ex_Unseen_Forces_116-115_verso.jpg"
+]
+},
+{
+"id": "leilao-1-40",
+"name": "Dragonite ex δ",
+"set": "Expansion Pack",
+"tags": [],
+"cond": "NM",
+"lang": "Japonês",
+"flag": "🇯🇵",
+"price": "R$ 1.600",
+"thumb": "",
+"media": []
+},
+{
+"id": "leilao-1-41",
+"name": "Tyranitar ex δ",
+"set": "Holon Phantoms",
+"tags": [],
+"cond": "NM",
+"lang": "Japonês",
+"flag": "🇯🇵",
+"price": "R$ 190",
+"thumb": "",
+"media": []
+},
+{
+"id": "leilao-1-2",
+"name": "Skarmory ex",
+"set": "Power Keepers",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 550",
+"thumb": "admin/leilao-1/thumb/02_Skarmory_ex_Power_Keepers_98-108_frente.jpg",
+"media": [
+"admin/leilao-1/img/02_Skarmory_ex_Power_Keepers_98-108_frente.jpg",
+"admin/leilao-1/img/02_Skarmory_ex_Power_Keepers_98-108_frente_angulo.jpg",
+"admin/leilao-1/img/02_Skarmory_ex_Power_Keepers_98-108_verso.jpg",
+"admin/leilao-1/img/02_Skarmory_ex_Power_Keepers_98-108_verso_2.jpg"
+]
+},
+{
+"id": "leilao-1-13",
+"name": "Tyranitar ex",
+"set": "POP Series 1",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 550",
+"thumb": "admin/leilao-1/thumb/13_Tyranitar_ex_POP1_frente.jpg",
+"media": [
+"admin/leilao-1/img/13_Tyranitar_ex_POP1_frente.jpg",
+"admin/leilao-1/img/13_Tyranitar_ex_POP1_verso.jpg",
+"admin/leilao-1/img/13_Tyranitar_ex_POP1_video.mp4"
+]
+},
+{
+"id": "leilao-1-17",
+"name": "Scizor ex",
+"set": "Unseen Forces",
+"tags": [],
+"cond": "D",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 400",
+"thumb": "admin/leilao-1/thumb/17_Scizor_ex_Unseen_Forces_frente.jpg",
+"media": [
+"admin/leilao-1/img/17_Scizor_ex_Unseen_Forces_frente.jpg",
+"admin/leilao-1/img/17_Scizor_ex_Unseen_Forces_frente_angulo.jpg",
+"admin/leilao-1/img/17_Scizor_ex_Unseen_Forces_verso.jpg",
+"admin/leilao-1/img/17_Scizor_ex_Unseen_Forces_video.mp4"
+]
+},
+{
+"id": "leilao-2-1",
+"name": "Vaporeon",
+"set": "Jungle",
+"tags": [],
+"cond": "NM",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 490",
+"thumb": "admin/leilao-2/thumb/01_Vaporeon_Jungle_frente.jpg",
+"media": [
+"admin/leilao-2/img/01_Vaporeon_Jungle_frente.jpg",
+"admin/leilao-2/img/01_Vaporeon_Jungle_verso.jpg",
+"admin/leilao-2/img/01_Vaporeon_Jungle_video.mp4"
+]
+},
+{
+"id": "leilao-2-2",
+"name": "Snorlax",
+"set": "Jungle",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 900",
+"thumb": "admin/leilao-2/thumb/02_Snorlax_Jungle_frente.jpg",
+"media": [
+"admin/leilao-2/img/02_Snorlax_Jungle_frente.jpg",
+"admin/leilao-2/img/02_Snorlax_Jungle_frente_angulo.jpg",
+"admin/leilao-2/img/02_Snorlax_Jungle_verso.jpg",
+"admin/leilao-2/img/02_Snorlax_Jungle_verso_angulo.jpg",
+"admin/leilao-2/img/02_Snorlax_Jungle_video.mp4"
+]
+},
+{
+"id": "leilao-2-3",
+"name": "Charizard",
+"set": "Base Set",
+"tags": [],
+"cond": "HP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 2.550",
+"thumb": "admin/leilao-2/thumb/03_Charizard_Base_Set_frente.jpg",
+"media": [
+"admin/leilao-2/img/03_Charizard_Base_Set_frente.jpg",
+"admin/leilao-2/img/03_Charizard_Base_Set_frente_angulo.jpg",
+"admin/leilao-2/img/03_Charizard_Base_Set_verso.jpg",
+"admin/leilao-2/img/03_Charizard_Base_Set_verso_angulo.jpg",
+"admin/leilao-2/img/03_Charizard_Base_Set_video.mp4"
+]
+},
+{
+"id": "leilao-2-4",
+"name": "Kangaskhan",
+"set": "Jungle",
+"tags": [],
+"cond": "MP+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 130",
+"thumb": "admin/leilao-2/thumb/04_Kangaskhan_Jungle_frente.jpg",
+"media": [
+"admin/leilao-2/img/04_Kangaskhan_Jungle_frente.jpg",
+"admin/leilao-2/img/04_Kangaskhan_Jungle_verso.jpg",
+"admin/leilao-2/img/04_Kangaskhan_Jungle_verso_angulo.jpg",
+"admin/leilao-2/img/04_Kangaskhan_Jungle_video.mp4"
+]
+},
+{
+"id": "leilao-2-5",
+"name": "Dark Blastoise",
+"set": "Team Rocket",
+"tags": [],
+"cond": "MP",
+"lang": "Japonês",
+"flag": "🇯🇵",
+"price": "R$ 350",
+"thumb": "admin/leilao-2/thumb/05_Dark_Blastoise_JP_frente.jpg",
+"media": [
+"admin/leilao-2/img/05_Dark_Blastoise_JP_frente.jpg",
+"admin/leilao-2/img/05_Dark_Blastoise_JP_frente_angulo.jpg",
+"admin/leilao-2/img/05_Dark_Blastoise_JP_verso.jpg",
+"admin/leilao-2/img/05_Dark_Blastoise_JP_video.mp4"
+]
+},
+{
+"id": "leilao-2-6",
+"name": "Togetic",
+"set": "Neo Genesis",
+"tags": [],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 200",
+"thumb": "admin/leilao-2/thumb/06_Togetic_Neo_Genesis_frente.jpg",
+"media": [
+"admin/leilao-2/img/06_Togetic_Neo_Genesis_frente.jpg",
+"admin/leilao-2/img/06_Togetic_Neo_Genesis_frente_2.jpg",
+"admin/leilao-2/img/06_Togetic_Neo_Genesis_frente_angulo.jpg",
+"admin/leilao-2/img/06_Togetic_Neo_Genesis_frente_angulo_2.jpg",
+"admin/leilao-2/img/06_Togetic_Neo_Genesis_detalhe.jpg",
+"admin/leilao-2/img/06_Togetic_Neo_Genesis_verso.jpg",
+"admin/leilao-2/img/06_Togetic_Neo_Genesis_video.mp4"
+]
+},
+{
+"id": "leilao-2-7",
+"name": "Magneton",
+"set": "Fossil",
+"tags": [
+"1ª Edição"
+],
+"cond": "HP",
+"lang": "Português",
+"flag": "🇧🇷",
+"price": "R$ 250",
+"thumb": "admin/leilao-2/thumb/07_Magneton_Fossil_BR_1ED_frente.jpg",
+"media": [
+"admin/leilao-2/img/07_Magneton_Fossil_BR_1ED_frente.jpg",
+"admin/leilao-2/img/07_Magneton_Fossil_BR_1ED_frente_angulo.jpg",
+"admin/leilao-2/img/07_Magneton_Fossil_BR_1ED_verso.jpg",
+"admin/leilao-2/img/07_Magneton_Fossil_BR_1ED_video.mp4"
+]
+},
+{
+"id": "leilao-2-8",
+"name": "Entei",
+"set": "Neo Revelation",
+"tags": [],
+"cond": "MP+/SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 1.500",
+"thumb": "admin/leilao-2/thumb/08_Entei_Neo_Revelation_frente.jpg",
+"media": [
+"admin/leilao-2/img/08_Entei_Neo_Revelation_frente.jpg",
+"admin/leilao-2/img/08_Entei_Neo_Revelation_frente_angulo.jpg",
+"admin/leilao-2/img/08_Entei_Neo_Revelation_detalhe.jpg",
+"admin/leilao-2/img/08_Entei_Neo_Revelation_verso.jpg",
+"admin/leilao-2/img/08_Entei_Neo_Revelation_verso_angulo.jpg",
+"admin/leilao-2/img/08_Entei_Neo_Revelation_video.mp4"
+]
+},
+{
+"id": "leilao-2-9",
+"name": "Dark Vileplume",
+"set": "Team Rocket",
+"tags": [],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 250",
+"thumb": "admin/leilao-2/thumb/09_Dark_Vileplume_Team_Rocket_frente.jpg",
+"media": [
+"admin/leilao-2/img/09_Dark_Vileplume_Team_Rocket_frente.jpg",
+"admin/leilao-2/img/09_Dark_Vileplume_Team_Rocket_frente_2.jpg",
+"admin/leilao-2/img/09_Dark_Vileplume_Team_Rocket_verso.jpg",
+"admin/leilao-2/img/09_Dark_Vileplume_Team_Rocket_video.mp4"
+]
+},
+{
+"id": "leilao-2-10",
+"name": "Charmander",
+"set": "Expansion Pack",
+"tags": [],
+"cond": "MP",
+"lang": "Japonês",
+"flag": "🇯🇵",
+"price": "R$ 200",
+"thumb": "",
+"media": []
+},
+{
+"id": "leilao-2-11",
+"name": "Togetic",
+"set": "Aquapolis",
+"tags": [],
+"cond": "MP+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 1.300",
+"thumb": "admin/leilao-2/thumb/11_Togetic_Aquapolis_frente.jpg",
+"media": [
+"admin/leilao-2/img/11_Togetic_Aquapolis_frente.jpg",
+"admin/leilao-2/img/11_Togetic_Aquapolis_frente_angulo.jpg",
+"admin/leilao-2/img/11_Togetic_Aquapolis_verso.jpg",
+"admin/leilao-2/img/11_Togetic_Aquapolis_verso_2.jpg",
+"admin/leilao-2/img/11_Togetic_Aquapolis_video.mp4"
+]
+},
+{
+"id": "leilao-2-12",
+"name": "Magneton",
+"set": "Skyridge",
+"tags": [
+"Reverse"
+],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 900",
+"thumb": "admin/leilao-2/thumb/12_Magneton_Skyridge_frente.jpg",
+"media": [
+"admin/leilao-2/img/12_Magneton_Skyridge_frente.jpg",
+"admin/leilao-2/img/12_Magneton_Skyridge_frente_angulo.jpg",
+"admin/leilao-2/img/12_Magneton_Skyridge_verso.jpg",
+"admin/leilao-2/img/12_Magneton_Skyridge_verso_angulo.jpg",
+"admin/leilao-2/img/12_Magneton_Skyridge_video.mp4"
+]
+},
+{
+"id": "leilao-2-13",
+"name": "Hypno",
+"set": "Aquapolis",
+"tags": [
+"Reverse"
+],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 750",
+"thumb": "admin/leilao-2/thumb/13_Hypno_Aquapolis_frente.jpg",
+"media": [
+"admin/leilao-2/img/13_Hypno_Aquapolis_frente.jpg",
+"admin/leilao-2/img/13_Hypno_Aquapolis_verso.jpg",
+"admin/leilao-2/img/13_Hypno_Aquapolis_verso_angulo.jpg",
+"admin/leilao-2/img/13_Hypno_Aquapolis_video.mp4"
+]
+},
+{
+"id": "leilao-2-14",
+"name": "Koga's Beedrill",
+"set": "Gym Challenge",
+"tags": [],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 250",
+"thumb": "admin/leilao-2/thumb/14_Kogas_Beedrill_frente.jpg",
+"media": [
+"admin/leilao-2/img/14_Kogas_Beedrill_frente.jpg",
+"admin/leilao-2/img/14_Kogas_Beedrill_frente_angulo.jpg",
+"admin/leilao-2/img/14_Kogas_Beedrill_verso.jpg",
+"admin/leilao-2/img/14_Kogas_Beedrill_video.mp4"
+]
+},
+{
+"id": "leilao-2-15",
+"name": "Misty's Gyarados",
+"set": "Gym Challenge",
+"tags": [],
+"cond": "SP+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 1.500",
+"thumb": "admin/leilao-2/thumb/15_Mistys_Gyarados_frente.jpg",
+"media": [
+"admin/leilao-2/img/15_Mistys_Gyarados_frente.jpg",
+"admin/leilao-2/img/15_Mistys_Gyarados_frente_angulo.jpg",
+"admin/leilao-2/img/15_Mistys_Gyarados_verso.jpg",
+"admin/leilao-2/img/15_Mistys_Gyarados_video.mp4"
+]
+},
+{
+"id": "leilao-2-16",
+"name": "Blaine's Arcanine",
+"set": "Gym Challenge",
+"tags": [],
+"cond": "SP-",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 590",
+"thumb": "admin/leilao-2/thumb/16_Blaines_Arcanine_frente.jpg",
+"media": [
+"admin/leilao-2/img/16_Blaines_Arcanine_frente.jpg",
+"admin/leilao-2/img/16_Blaines_Arcanine_frente_angulo.jpg",
+"admin/leilao-2/img/16_Blaines_Arcanine_verso.jpg",
+"admin/leilao-2/img/16_Blaines_Arcanine_video.mp4"
+]
+},
+{
+"id": "leilao-2-17",
+"name": "Erika's Vileplume",
+"set": "Gym Heroes",
+"tags": [],
+"cond": "SP+/NM",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 300",
+"thumb": "admin/leilao-2/thumb/17_Erikas_Vileplume_frente.jpg",
+"media": [
+"admin/leilao-2/img/17_Erikas_Vileplume_frente.jpg",
+"admin/leilao-2/img/17_Erikas_Vileplume_verso.jpg",
+"admin/leilao-2/img/17_Erikas_Vileplume_video.mp4"
+]
+},
+{
+"id": "leilao-2-18",
+"name": "Misty's Seadra",
+"set": "Gym Heroes",
+"tags": [
+"Pre-release"
+],
+"cond": "NM",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 450",
+"thumb": "admin/leilao-2/thumb/18_Mistys_Seadra_Prerelease_frente.jpg",
+"media": [
+"admin/leilao-2/img/18_Mistys_Seadra_Prerelease_frente.jpg",
+"admin/leilao-2/img/18_Mistys_Seadra_Prerelease_frente_2.jpg",
+"admin/leilao-2/img/18_Mistys_Seadra_Prerelease_frente_angulo.jpg",
+"admin/leilao-2/img/18_Mistys_Seadra_Prerelease_verso.jpg",
+"admin/leilao-2/img/18_Mistys_Seadra_Prerelease_video.mp4"
+]
+},
+{
+"id": "leilao-2-19",
+"name": "Sandslash",
+"set": "Legendary Collection",
+"tags": [
+"Reverse"
+],
+"cond": "MP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 600",
+"thumb": "admin/leilao-2/thumb/19_Sandslash_Legendary_Collection_frente.jpg",
+"media": [
+"admin/leilao-2/img/19_Sandslash_Legendary_Collection_frente.jpg",
+"admin/leilao-2/img/19_Sandslash_Legendary_Collection_frente_angulo.jpg",
+"admin/leilao-2/img/19_Sandslash_Legendary_Collection_verso.jpg",
+"admin/leilao-2/img/19_Sandslash_Legendary_Collection_video.mp4"
+]
+},
+{
+"id": "leilao-2-20",
+"name": "Nidoqueen",
+"set": "Legendary Collection",
+"tags": [
+"Reverse"
+],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 2.300",
+"thumb": "admin/leilao-2/thumb/20_Nidoqueen_Legendary_Collection_frente.jpg",
+"media": [
+"admin/leilao-2/img/20_Nidoqueen_Legendary_Collection_frente.jpg",
+"admin/leilao-2/img/20_Nidoqueen_Legendary_Collection_verso.jpg",
+"admin/leilao-2/img/20_Nidoqueen_Legendary_Collection_video.mp4"
+]
+},
+{
+"id": "leilao-2-21",
+"name": "Scoop Up",
+"set": "Legendary Collection",
+"tags": [
+"Reverse"
+],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 700",
+"thumb": "admin/leilao-2/thumb/21_Scoop_Up_Legendary_Collection_frente.jpg",
+"media": [
+"admin/leilao-2/img/21_Scoop_Up_Legendary_Collection_frente.jpg",
+"admin/leilao-2/img/21_Scoop_Up_Legendary_Collection_verso.jpg",
+"admin/leilao-2/img/21_Scoop_Up_Legendary_Collection_video.mp4"
+]
+},
+{
+"id": "leilao-2-22",
+"name": "Electrode",
+"set": "Legendary Collection",
+"tags": [
+"Reverse"
+],
+"cond": "D+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 500",
+"thumb": "admin/leilao-2/thumb/22_Electrode_Legendary_Collection_frente.jpg",
+"media": [
+"admin/leilao-2/img/22_Electrode_Legendary_Collection_frente.jpg",
+"admin/leilao-2/img/22_Electrode_Legendary_Collection_frente_angulo.jpg",
+"admin/leilao-2/img/22_Electrode_Legendary_Collection_verso.jpg",
+"admin/leilao-2/img/22_Electrode_Legendary_Collection_video.mp4"
+]
+},
+{
+"id": "leilao-2-23",
+"name": "Nidoking",
+"set": "Legendary Collection",
+"tags": [
+"Reverse"
+],
+"cond": "SP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 2.500",
+"thumb": "admin/leilao-2/thumb/23_Nidoking_Legendary_Collection_frente.jpg",
+"media": [
+"admin/leilao-2/img/23_Nidoking_Legendary_Collection_frente.jpg",
+"admin/leilao-2/img/23_Nidoking_Legendary_Collection_verso.jpg",
+"admin/leilao-2/img/23_Nidoking_Legendary_Collection_video.mp4"
+]
+},
+{
+"id": "leilao-2-24",
+"name": "Dark Vaporeon",
+"set": "Team Rocket",
+"tags": [],
+"cond": "D+",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 30",
+"thumb": "admin/leilao-2/thumb/24_Dark_Vaporeon_Team_Rocket_frente.jpg",
+"media": [
+"admin/leilao-2/img/24_Dark_Vaporeon_Team_Rocket_frente.jpg",
+"admin/leilao-2/img/24_Dark_Vaporeon_Team_Rocket_verso.jpg",
+"admin/leilao-2/img/24_Dark_Vaporeon_Team_Rocket_verso_angulo.jpg"
+]
+},
+{
+"id": "leilao-2-25",
+"name": "Scizor",
+"set": "Wizards Black Star Promos",
+"tags": [],
+"cond": "HP",
+"lang": "Inglês",
+"flag": "🇺🇸",
+"price": "R$ 70",
+"thumb": "admin/leilao-2/thumb/25_Scizor_Promo_frente.jpg",
+"media": [
+"admin/leilao-2/img/25_Scizor_Promo_frente.jpg",
+"admin/leilao-2/img/25_Scizor_Promo_frente_angulo.jpg",
+"admin/leilao-2/img/25_Scizor_Promo_frente_angulo_2.jpg",
+"admin/leilao-2/img/25_Scizor_Promo_verso.jpg",
+"admin/leilao-2/img/25_Scizor_Promo_verso_2.jpg"
+]
+}
+]
