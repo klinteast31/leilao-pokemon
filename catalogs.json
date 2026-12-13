@@ -1,0 +1,12 @@
+[
+ {
+  "slug": "leilao-1",
+  "name": "Leilão 1",
+  "desc": "Cartas da era EX e Delta Species"
+ },
+ {
+  "slug": "leilao-2",
+  "name": "Leilão 2",
+  "desc": "Cartas da era Wizards e Neo"
+ }
+]

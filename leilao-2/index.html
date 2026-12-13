@@ -25,6 +25,8 @@ button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
 <body>
 <style>
 header{padding:20px max(4vw,14px) 14px;border-bottom:3px solid var(--yel);background:linear-gradient(180deg,#1b2d63,var(--bg))}
+.back{display:inline-block;margin-bottom:10px;color:var(--mute);font-size:14px;text-decoration:none;padding:6px 0}
+.back:hover{color:var(--ink)}
 header h1{font-size:clamp(26px,6vw,38px);font-weight:800}
 header p{margin:6px 0 0;color:var(--mute);max-width:62ch}
 .all{margin-top:12px;min-height:46px;padding:0 18px;border:0;border-radius:10px;background:var(--yel);color:#1a1400;font:700 16px Outfit,sans-serif}
@@ -36,6 +38,7 @@ header p{margin:6px 0 0;color:var(--mute);max-width:62ch}
 #mall{font-size:13px;color:var(--mute);margin:6px 0 0;min-height:1em}
 </style>
 <header>
+  <a class="back" href="../">← Meus catálogos</a>
   <h1>Leilão 2 · cartas Pokémon</h1>
   <p>Toque no botão verde de uma carta para mandar todas as fotos dela no WhatsApp.</p>
   <button class="all" id="all" disabled>Preparando fotos…</button>
