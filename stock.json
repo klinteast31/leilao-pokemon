@@ -596,8 +596,11 @@
 "lang": "Japonês",
 "flag": "🇯🇵",
 "price": "R$ 1.600",
-"thumb": "",
-"media": []
+"thumb": "admin/leilao-1/thumb/40_Dragonite_ex_Delta_frente.jpg",
+"media": [
+"admin/leilao-1/img/40_Dragonite_ex_Delta_frente.jpg",
+"admin/leilao-1/img/40_Dragonite_ex_Delta_verso.jpg"
+]
 },
 {
 "id": "leilao-1-41",
@@ -608,8 +611,11 @@
 "lang": "Japonês",
 "flag": "🇯🇵",
 "price": "R$ 190",
-"thumb": "",
-"media": []
+"thumb": "admin/leilao-1/thumb/41_Tyranitar_ex_Delta_frente.jpg",
+"media": [
+"admin/leilao-1/img/41_Tyranitar_ex_Delta_frente.jpg",
+"admin/leilao-1/img/41_Tyranitar_ex_Delta_verso.jpg"
+]
 },
 {
 "id": "leilao-1-2",
