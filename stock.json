@@ -553,8 +553,12 @@
 "lang": "Inglês",
 "flag": "🇺🇸",
 "price": "R$ 750",
-"thumb": "",
-"media": []
+"thumb": "admin/leilao-1/thumb/39_Cradily_ex_TMvTA_frente.jpg",
+"media": [
+"admin/leilao-1/img/39_Cradily_ex_TMvTA_frente.jpg",
+"admin/leilao-1/img/39_Cradily_ex_TMvTA_verso.jpg",
+"admin/leilao-1/img/39_Cradily_ex_TMvTA_video.mp4"
+]
 },
 {
 "id": "leilao-1-3",
