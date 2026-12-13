@@ -824,8 +824,13 @@
 "lang": "Japonês",
 "flag": "🇯🇵",
 "price": "R$ 200",
-"thumb": "",
-"media": []
+"thumb": "admin/leilao-2/thumb/10_Charmander_Expansion_Pack_JP_frente.jpg",
+"media": [
+"admin/leilao-2/img/10_Charmander_Expansion_Pack_JP_frente.jpg",
+"admin/leilao-2/img/10_Charmander_Expansion_Pack_JP_frente_angulo.jpg",
+"admin/leilao-2/img/10_Charmander_Expansion_Pack_JP_verso.jpg",
+"admin/leilao-2/img/10_Charmander_Expansion_Pack_JP_verso_angulo.jpg"
+]
 },
 {
 "id": "leilao-2-11",

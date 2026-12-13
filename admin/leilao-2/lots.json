@@ -171,8 +171,13 @@
 "n": 10,
 "t": "Charmander · 拡張パック",
 "s": "",
-"thumb": "",
-"f": [],
+"thumb": "10_Charmander_Expansion_Pack_JP_frente.jpg",
+"f": [
+"10_Charmander_Expansion_Pack_JP_frente.jpg",
+"10_Charmander_Expansion_Pack_JP_frente_angulo.jpg",
+"10_Charmander_Expansion_Pack_JP_verso.jpg",
+"10_Charmander_Expansion_Pack_JP_verso_angulo.jpg"
+],
 "flag": "🇯🇵",
 "title": "Charmander · 拡張パック",
 "caption": "*🇯🇵 Charmander · 拡張パック*\n🏷️ Condição: MP\n📉 Liga (R$): Não tem na Liga ❌\n💰 Lance inicial: R$ 200",
