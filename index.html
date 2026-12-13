@@ -33,11 +33,16 @@ header{height:58px;padding:0 max(4vw,14px);background:#1a0c38e6;border-bottom:2p
 .hin h1{grid-column:2;line-height:0}
 .hin h1 img{height:44px;width:auto;display:block}
 .lg{grid-column:3;justify-self:end;min-height:36px;padding:0 14px;border-radius:999px;background:linear-gradient(180deg,var(--pink2),var(--pink));color:#2a0a24;font:800 14px Outfit,sans-serif;text-decoration:none;display:flex;align-items:center}
+.shr{grid-column:1;grid-row:1;justify-self:start;min-height:36px;padding:0 12px 0 10px;border-radius:999px;border:1px solid var(--pink);background:#ffffff10;color:var(--ink);font:700 14px Outfit,sans-serif;display:flex;align-items:center;gap:6px}
+.shr svg{width:18px;height:18px}
+.hin h1{grid-row:1}.lg{grid-row:1}
+@media(max-width:360px){.shr span{display:none}}
 .lg.adm{background:#ffffff1a;color:var(--ink);border:1px solid var(--pink)}
 .admbar{display:none;margin:0 0 12px;padding:8px 12px;border-radius:10px;background:#ff5fa81f;border:1px dashed var(--pink);font-size:13px;color:var(--pink2)}
 .isadm .admbar{display:block}
 </style>
 <header><div class="hin">
+  <button class="shr" id="share" aria-label="Compartilhar o site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>Compartilhar</span></button>
   <h1><img src="logo.png" alt="The EX Factory" width="260" height="148"></h1>
   <a class="lg" id="login" href="/login/">Login</a>
 </div></header>
@@ -156,6 +161,7 @@ footer{max-width:1100px;margin:0 auto;padding:10px max(4vw,14px) 30px;color:var(
 .cta.in{background:#ffffff14;color:var(--ink);border:1.5px solid var(--pink)}
 .cta.wa{background:#25d366;color:#04210f}
 .cta[disabled]{opacity:.5}
+.cta[hidden]{display:none}
 .sold .addbig{display:none}
 .ghost{min-height:46px;border:1px solid #ffffff33;border-radius:12px;background:transparent;font-weight:600}
 .amkbig{display:none;min-height:46px;border-radius:12px;border:1px dashed var(--pink);background:#ff5fa814;color:var(--pink2);font-weight:700}
@@ -212,6 +218,35 @@ footer{max-width:1100px;margin:0 auto;padding:10px max(4vw,14px) 30px;color:var(
     </form>
     <datalist id="e-conds"><option>NM</option><option>SP+/NM</option><option>SP+</option><option>SP</option><option>SP-</option><option>MP+/SP</option><option>MP+</option><option>MP</option><option>HP</option><option>D+</option><option>D</option></datalist>
     <datalist id="e-sets"></datalist>
+  </div>
+</div>
+
+<style>
+.lnk{display:flex;gap:8px;margin-top:12px}
+.lnk input{flex:1;min-height:48px;border-radius:12px;border:1px solid #ffffff33;background:var(--deep);color:var(--ink);font:600 16px Inter,sans-serif;padding:0 12px}
+.lnk button{min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid var(--pink);background:transparent;color:var(--pink2);font-weight:700}
+.qrbox{display:none;margin-top:14px;text-align:center}
+.qrbox.on{display:block}
+.qrbox img{width:min(100%,300px);border-radius:16px;box-shadow:0 10px 26px #0008}
+.qrbox p{color:var(--mute);font-size:13px;margin:8px 0 0}
+</style>
+<div class="sheet" id="shsheet" aria-hidden="true">
+  <div class="bg" data-close></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="shtitle">
+    <div class="grab"></div>
+    <h2 id="shtitle">Compartilhar a loja</h2>
+    <p class="sub">Mande o link ou mostre o QR Code para a pessoa abrir a loja no celular.</p>
+    <div class="lnk"><input id="shurl" type="text" readonly value="https://theexfactory.vercel.app" aria-label="Link da loja"><button id="shcopy">Copiar</button></div>
+    <div class="btns">
+      <button class="cta" id="shnative">Enviar link</button>
+      <button class="cta in" id="shqr">Gerar QR Code</button>
+    </div>
+    <div class="qrbox" id="qrbox">
+      <img src="qr.png" alt="QR Code que abre theexfactory.vercel.app" width="300" height="326">
+      <p>Aponte a câmera do celular para abrir a loja.</p>
+      <div class="btns"><a class="cta" id="qrdl" href="qr.png" download="QR The EX Factory.png" style="text-decoration:none">Baixar QR Code</a></div>
+    </div>
+    <div class="btns"><button class="ghost" data-close>Fechar</button></div>
   </div>
 </div>
 
@@ -419,6 +454,15 @@ $('eform').addEventListener('submit',async e=>{e.preventDefault();if(!cur)return
 $('e-reset').addEventListener('click',async()=>{if(!cur)return;
   if(await saveEdit(cur.id,{name:'',set:'',cond:'',price:''},'Voltou ao original'))$('eform').classList.remove('on')});
 
+/* compartilhar */
+const SITE='https://theexfactory.vercel.app';
+$('share').addEventListener('click',()=>{$('qrbox').classList.remove('on');$('shqr').hidden=false;openSheet('shsheet')});
+$('shcopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(SITE);toast('Link copiado')}catch(e){$('shurl').select();toast('Selecione e copie o link')}});
+$('shnative').addEventListener('click',async()=>{
+  if(navigator.share){try{await navigator.share({title:'The EX Factory',text:'Cartas Pokémon à venda na The EX Factory',url:SITE})}catch(e){}}
+  else{try{await navigator.clipboard.writeText(SITE);toast('Link copiado')}catch(e){}}
+});
+$('shqr').addEventListener('click',()=>{$('qrbox').classList.add('on');$('shqr').hidden=true;setTimeout(()=>$('qrbox').scrollIntoView({behavior:'smooth',block:'center'}),60)});
 function openSheet(id){document.querySelectorAll('.sheet.on').forEach(s=>{s.classList.remove('on');s.setAttribute('aria-hidden','true')});$(id).classList.add('on');$(id).setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
 function closeAll(){document.querySelectorAll('.sheet.on').forEach(s=>{s.classList.remove('on');s.setAttribute('aria-hidden','true')});document.body.style.overflow='';$('sgal').innerHTML='';cur=null}
 document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',closeAll));

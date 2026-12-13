@@ -1,8 +1,53 @@
 {
   "trailingSlash": true,
   "headers": [
-    { "source": "/admin/", "headers": [{ "key": "Cache-Control", "value": "private, no-store" }, { "key": "X-Robots-Tag", "value": "noindex" }] },
-    { "source": "/admin/:slug/", "headers": [{ "key": "Cache-Control", "value": "private, no-store" }, { "key": "X-Robots-Tag", "value": "noindex" }] },
-    { "source": "/admin/:path*.json", "headers": [{ "key": "Cache-Control", "value": "private, no-store" }] }
+    {
+      "source": "/admin/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/admin/:slug/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/admin/:path*.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "leilao-pokemon-seven.vercel.app"
+        }
+      ],
+      "destination": "https://theexfactory.vercel.app/:path*",
+      "permanent": false
+    }
   ]
 }
