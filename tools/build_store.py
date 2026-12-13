@@ -21,5 +21,11 @@ for cat in json.load(open(root / 'admin/catalogs.json')):
             'thumb': f"admin/{cat['slug']}/thumb/{l['thumb']}" if l['thumb'] else '',
             'media': [f"admin/{cat['slug']}/img/{f}" for f in l['f']],
         })
+for p in json.load(open(root / 'admin/produtos.json')):
+    f = p.get('f', [])
+    out.append({**{k: p[k] for k in ('id', 'name', 'set', 'tags', 'cond', 'flag', 'price')},
+                'lang': LANG.get(p['flag'], ''),
+                'thumb': f"admin/produtos/thumb/{f[0]}" if f else '',
+                'media': [f"admin/produtos/img/{x}" for x in f]})
 json.dump(out, open(root / 'stock.json', 'w'), ensure_ascii=False, indent=0)
 print(len(out), 'cartas;', len({c['set'] for c in out}), 'coleções')

@@ -16,7 +16,7 @@
    COLOUR: roxo-noite e rosa da marca The EX Factory; condição em verde/azul/âmbar/laranja/vermelho
    TYPE: Outfit nos títulos e preços, Inter no resto. LAYOUT: barra fina com logo, filtros fixos, grade */
 :root{color-scheme:dark;--bg:#24124a;--panel:#34206b;--ink:#fbf4ff;--mute:#c6b5e6;--pink:#ff5fa8;--pink2:#ffa1cf;--deep:#170a33;
---nm:#2fd17c;--sp:#4fb3ff;--mp:#f7c83a;--hp:#ff9a3c;--d:#ff5c6c}
+--mint:#3fe6e0;--nm:#2fd17c;--sp:#4fb3ff;--mp:#f7c83a;--hp:#ff9a3c;--d:#ff5c6c}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:radial-gradient(120% 60% at 50% 0%,#4a2391 0%,var(--bg) 55%) fixed,var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(90px + env(safe-area-inset-bottom))}
 h1,h2,h3{font-family:Outfit,system-ui,sans-serif;margin:0;line-height:1.1;text-wrap:balance}
@@ -46,6 +46,21 @@ header{height:58px;padding:0 max(4vw,14px);background:#1a0c38e6;border-bottom:2p
   <h1><img src="logo.png" alt="The EX Factory" width="260" height="148"></h1>
   <a class="lg" id="login" href="/login/">Login</a>
 </div></header>
+
+<style>
+.hl{max-width:1100px;margin:0 auto;padding:12px 0 6px}
+.hl[hidden]{display:none}
+.hl h2{margin:0 max(4vw,14px) 8px;font:800 17px Outfit,sans-serif;color:var(--pink2);display:flex;align-items:baseline;gap:8px}
+.hl h2 small{font:500 12px Inter,sans-serif;color:var(--mute)}
+.hlrow{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(4vw,14px);padding:2px max(4vw,14px) 10px;scrollbar-width:none}
+.hlrow::-webkit-scrollbar{display:none}
+.hli{flex:none;width:132px;scroll-snap-align:start;border:0;padding:0;background:none;color:var(--ink);text-align:left;display:flex;flex-direction:column;gap:4px;cursor:pointer}
+.hli .ph{box-shadow:0 0 0 2px var(--pink),0 6px 16px #0007}
+.hli .rk{position:absolute;top:5px;left:5px;background:var(--pink);color:#fff;font:800 12px Outfit,sans-serif;padding:2px 7px;border-radius:6px}
+.hli b{font-size:13px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hli .pr{color:var(--pink);font:800 15px Outfit,sans-serif}
+</style>
+<section class="hl" id="hl" aria-label="Destaques"><h2>Destaques <small>arraste para o lado →</small></h2><div class="hlrow" id="hlrow"></div></section>
 
 <style>
 .filters{position:sticky;top:0;z-index:5;background:#24124af2;backdrop-filter:blur(8px);padding:10px max(4vw,14px) 8px;border-bottom:1px solid #ffffff1a}
@@ -216,7 +231,7 @@ footer{max-width:1100px;margin:0 auto;padding:10px max(4vw,14px) 30px;color:var(
       <div class="row2"><button type="submit" class="cta" id="e-save">Salvar</button><button type="button" class="ghost" id="e-cancel">Cancelar</button></div>
       <button type="button" class="ghost" id="e-reset">Voltar ao original</button>
     </form>
-    <datalist id="e-conds"><option>NM</option><option>SP+/NM</option><option>SP+</option><option>SP</option><option>SP-</option><option>MP+/SP</option><option>MP+</option><option>MP</option><option>HP</option><option>D+</option><option>D</option></datalist>
+    <datalist id="e-conds"><option>MINT</option><option>NM</option><option>SP+/NM</option><option>SP+</option><option>SP</option><option>SP-</option><option>MP+/SP</option><option>MP+</option><option>MP</option><option>HP</option><option>D+</option><option>D</option></datalist>
     <datalist id="e-sets"></datalist>
   </div>
 </div>
@@ -275,6 +290,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s||'').replace(/δ/g,' delta ').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const COND=[
+  {k:'MINT',t:'Mint',d:'Perfeita, como saiu de fábrica.',c:'var(--mint)'},
   {k:'NM',t:'Near Mint',d:'Quase perfeita, sem marcas visíveis.',c:'var(--nm)'},
   {k:'SP',t:'Slightly Played',d:'Pouco uso: marcas leves nas bordas ou na superfície.',c:'var(--sp)'},
   {k:'MP',t:'Moderately Played',d:'Uso moderado: bordas gastas e alguns riscos.',c:'var(--mp)'},
@@ -316,7 +332,13 @@ Promise.all([fetch('stock.json').then(r=>r.json()),getEdits()]).then(([d,s])=>{
   render();restore();apply();updCart();
 }).catch(()=>{$('grid').innerHTML='<p class="empty">Não consegui carregar as cartas. Recarregue a página.</p>'});
 
+function renderHl(){
+  const top=cards.filter(c=>!sold.has(c.id)).sort((a,b)=>num(b.price)-num(a.price)).slice(0,12);
+  $('hlrow').innerHTML=top.map((c,i)=>`<button class="hli" data-id="${esc(c.id)}" aria-label="${esc(c.name)}, ${esc(c.price)}"><div class="ph">${c.thumb?`<img src="${esc(c.thumb)}" alt="" loading="lazy">`:'Foto em breve'}<span class="rk">${i+1}</span><span class="badge" style="--c:${color(c.cond)}">${esc(c.cond)}</span><span class="lang">${esc(c.flag)}</span></div><b>${esc(c.name)}</b><span class="pr">${esc(c.price)}</span></button>`).join('');
+  $('hl').dataset.n=top.length;
+}
 function render(){
+  renderHl();
   const order=[...cards].sort((a,b)=>sold.has(a.id)-sold.has(b.id));
   $('grid').innerHTML=order.map(c=>{const s=sold.has(c.id),inC=cart.includes(c.id);
     return `<article class="card${s?' sold':''}" data-id="${esc(c.id)}">
@@ -336,6 +358,7 @@ function apply(){
   const any=words.length||set||cond.size,avail=cards.filter(c=>!sold.has(c.id)).length;
   $('count').textContent=`${k} ${k===1?'carta':'cartas'}`+(any?'':` · ${avail} disponíveis`);
   $('reset').hidden=!any;
+  $('hl').hidden=!!any||!+$('hl').dataset.n;
   document.querySelectorAll('.cchip').forEach(b=>b.setAttribute('aria-pressed',cond.has(b.dataset.k)));
   try{sessionStorage.setItem('loja-f',JSON.stringify({q:$('q').value,set,cond:[...cond]}))}catch(e){}
 }
@@ -403,6 +426,7 @@ async function saveEdit(id,patch,msg){
 const setSold=(id,val)=>saveEdit(id,{sold:val},val?'Marcada como vendida':'Voltou à venda');
 function refresh(){build();render();apply();updCart();if(cur){cur=byId[cur.id];paintCard()}}
 
+$('hlrow').addEventListener('click',e=>{const b=e.target.closest('.hli');if(b)openCard(byId[b.dataset.id])});
 $('grid').addEventListener('click',e=>{const el=e.target.closest('.card');if(!el)return;const id=el.dataset.id;
   if(e.target.closest('.add'))return toggleCart(id);
   if(e.target.closest('.amk'))return setSold(id,!sold.has(id));

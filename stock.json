@@ -1114,5 +1114,49 @@
 "admin/leilao-2/img/25_Scizor_Promo_verso.jpg",
 "admin/leilao-2/img/25_Scizor_Promo_verso_2.jpg"
 ]
+},
+{
+"id": "prod-ancient-mew",
+"name": "Ancient Mew",
+"set": "Promo",
+"tags": [
+"Lacrado"
+],
+"cond": "MINT",
+"flag": "🇺🇸",
+"price": "R$ 1.850",
+"lang": "Inglês",
+"thumb": "",
+"media": []
+},
+{
+"id": "prod-booster-hidden-fates",
+"name": "Booster Hidden Fates",
+"set": "Hidden Fates",
+"tags": [
+"Lacrado"
+],
+"cond": "NM",
+"flag": "🇺🇸",
+"price": "R$ 550",
+"lang": "Inglês",
+"thumb": "admin/produtos/thumb/booster_hidden_fates.jpg",
+"media": [
+"admin/produtos/img/booster_hidden_fates.jpg"
+]
+},
+{
+"id": "prod-booster-shining-legends",
+"name": "Booster Shining Legends",
+"set": "Shining Legends",
+"tags": [
+"Lacrado"
+],
+"cond": "NM",
+"flag": "🇺🇸",
+"price": "R$ 1.050",
+"lang": "Inglês",
+"thumb": "",
+"media": []
 }
 ]
