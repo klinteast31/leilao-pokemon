@@ -424,8 +424,15 @@
 "lang": "Inglês",
 "flag": "🇺🇸",
 "price": "R$ 900",
-"thumb": "",
-"media": []
+"thumb": "admin/leilao-1/thumb/38_Mewtwo_Delta_Holon_Phantoms_frente.jpg",
+"media": [
+"admin/leilao-1/img/38_Mewtwo_Delta_Holon_Phantoms_frente.jpg",
+"admin/leilao-1/img/38_Mewtwo_Delta_Holon_Phantoms_frente_angulo.jpg",
+"admin/leilao-1/img/38_Mewtwo_Delta_Holon_Phantoms_verso.jpg",
+"admin/leilao-1/img/38_Mewtwo_Delta_Holon_Phantoms_verso_angulo.jpg",
+"admin/leilao-1/img/38_Mewtwo_Delta_Holon_Phantoms_verso_angulo_2.jpg",
+"admin/leilao-1/img/38_Mewtwo_Delta_Holon_Phantoms_video.mp4"
+]
 },
 {
 "id": "leilao-1-10",
