@@ -76,11 +76,25 @@ header p{margin:6px 0 0;color:var(--mute)}
 .tile .fl{position:absolute;top:4px;left:4px;font-size:13px;line-height:1}
 .tile .ok{display:none;position:absolute;inset:auto 0 0 0;background:var(--wa);color:#04210f;font:800 10px Outfit,sans-serif;text-align:center;padding:2px 0}
 .tile.done .ok{display:block}.tile.done img{opacity:.5}
+.sbox #selbtn[aria-pressed=true]{background:var(--wa);color:#04210f;border-color:var(--wa)}
+.tile .ck{display:none;position:absolute;top:5px;right:5px;width:26px;height:26px;border-radius:50%;border:2px solid #fff;background:#0008;color:#04210f;font:800 15px Outfit,sans-serif;place-items:center}
+.selmode .tile .ck{display:grid}
+.tile .ck{color:transparent}
+.tile.sel .ck{background:var(--wa);border-color:var(--wa);color:#04210f}
+.tile.sel .ph{box-shadow:0 0 0 3px var(--wa)}
+.tile.sel img{opacity:1}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--panel);border-top:2px solid var(--wa);padding:10px max(4vw,14px) calc(10px + env(safe-area-inset-bottom));display:none}
+.bar.on{display:block}
+.bar .in{max-width:640px;margin:0 auto;display:grid;gap:8px}
+.bar .top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px}
+.bar label{display:flex;align-items:center;gap:6px;color:var(--mute);font-size:13px}
+.bar input{width:18px;height:18px;accent-color:var(--wa)}
+.selmode .wrap{padding-bottom:190px}
 .empty{grid-column:1/-1;color:var(--mute);text-align:center;padding:40px 0}
 </style>
 <section id="v-estoque" hidden aria-labelledby="t-est">
   <div class="search" role="search">
-    <div class="sbox"><input id="q" type="search" placeholder="Pesquisar no estoque…" autocomplete="off" enterkeyhint="search" aria-label="Pesquisar no estoque"><button id="qclear" type="button" hidden>Limpar</button></div>
+    <div class="sbox"><input id="q" type="search" placeholder="Pesquisar no estoque…" autocomplete="off" enterkeyhint="search" aria-label="Pesquisar no estoque"><button id="qclear" type="button" hidden>Limpar</button><button id="selbtn" type="button" aria-pressed="false">Selecionar</button></div>
     <div class="chips" id="chips"></div>
     <p class="scount" id="qcount"></p>
   </div>
@@ -111,6 +125,14 @@ header p{margin:6px 0 0;color:var(--mute)}
 .msg{font-size:13px;color:var(--mute);min-height:1.2em;margin:8px 0 0}
 #warn{display:none;margin:8px 0 0;padding:10px 12px;border-radius:10px;background:#3a2a07;color:#ffe9a8;font-size:13px}
 </style>
+<div class="bar" id="bar" role="region" aria-label="Cartas selecionadas">
+  <div class="in">
+    <div class="top"><b id="selcount">0 cartas selecionadas</b><label><input type="checkbox" id="withvid"> Incluir vídeos</label></div>
+    <button class="send" id="selsend" disabled></button>
+    <div class="row"><button class="ghost" id="selcopy">Copiar legendas</button><button class="ghost" id="selclear">Limpar seleção</button></div>
+    <p class="msg" id="selmsg"></p>
+  </div>
+</div>
 <div class="sheet" id="sheet" aria-hidden="true">
   <div class="bg" id="sbg"></div>
   <div class="panel" role="dialog" aria-modal="true" aria-labelledby="stitle">
@@ -139,7 +161,7 @@ const canFiles=!!(navigator.canShare&&navigator.canShare({files:[new File(['x'],
 const url=(c,f,dir)=>`${c.slug}/${dir}/${encodeURIComponent(f)}`;
 const sentKey=c=>'leilao-enviados/'+c.slug;
 const getSent=c=>{try{return new Set(JSON.parse(localStorage.getItem(sentKey(c))||'[]'))}catch(e){return new Set()}};
-let cats=[],all=[],filter='todos';
+let cats=[],all=[],filter='todos',selMode=false;const sel=new Set();
 
 /* tabs */
 const show=v=>{
@@ -147,7 +169,7 @@ const show=v=>{
   $('t-cat').setAttribute('aria-selected',v==='catalogos');$('t-est').setAttribute('aria-selected',v==='estoque');
   try{history.replaceState(null,'',v==='estoque'?'#estoque':location.pathname)}catch(e){}
 };
-document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>show(t.dataset.v)));
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{if(t.dataset.v!=='estoque'&&selMode)setSelMode(false);show(t.dataset.v)}));
 
 /* data */
 fetch('catalogs.json').then(r=>r.json()).then(async list=>{
@@ -180,8 +202,8 @@ $('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)
 function renderGrid(){
   const sentBy={};cats.forEach(c=>sentBy[c.slug]=getSent(c));
   $('grid').innerHTML=all.map((x,i)=>{const {c,l}=x;
-    return `<button class="tile${sentBy[c.slug].has(x.id)?' done':''}" data-i="${i}" aria-label="${esc(l.title)}">
-      <div class="ph">${l.thumb?`<img src="${url(c,l.thumb,'thumb')}" alt="" loading="lazy">`:'Sem foto'}<span class="fl">${esc(l.flag)}</span><span class="ok">✓ ENVIADO</span></div>
+    return `<button class="tile${sentBy[c.slug].has(x.id)?' done':''}${sel.has(i)?' sel':''}" data-i="${i}" aria-label="${esc(l.title)}">
+      <div class="ph">${l.thumb?`<img src="${url(c,l.thumb,'thumb')}" alt="" loading="lazy">`:'Sem foto'}<span class="fl">${esc(l.flag)}</span><span class="ok">✓ ENVIADO</span><span class="ck">✓</span></div>
       <span class="nm">${esc(l.title.split(' · ')[0])}</span><span class="pr">${esc(l.lance)}</span>
     </button>`}).join('')+'<p class="empty" id="none" hidden>Nenhuma carta encontrada.</p>';
   applyFilter();
@@ -200,8 +222,50 @@ $('qclear').addEventListener('click',()=>{$('q').value='';applyFilter();$('q').f
 
 /* sheet */
 let cur=null,files=null;
-const asFile=async(c,f)=>{const r=await fetch(url(c,f,'img'));if(!r.ok)throw 0;return new File([await r.blob()],f,{type:f.endsWith('.mp4')?'video/mp4':'image/jpeg'})};
-$('grid').addEventListener('click',e=>{const t=e.target.closest('.tile');if(t)openSheet(all[t.dataset.i])});
+const fcache={};
+const asFile=(c,f)=>fcache[c.slug+'/'+f]||(fcache[c.slug+'/'+f]=fetch(url(c,f,'img')).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>new File([b],c.slug+'_'+f,{type:f.endsWith('.mp4')?'video/mp4':'image/jpeg'})).catch(e=>{delete fcache[c.slug+'/'+f];throw e}));
+$('grid').addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t)return;
+  if(!selMode){openSheet(all[t.dataset.i]);return}
+  const i=+t.dataset.i;if(sel.has(i))sel.delete(i);else{if(!all[i].l.f.length){$('selmsg').textContent='Essa carta ainda não tem fotos.';return}sel.add(i)}
+  t.classList.toggle('sel',sel.has(i));updBar()});
+/* selection */
+const selFiles=()=>{const vid=$('withvid').checked;return [...sel].flatMap(i=>{const {c,l}=all[i];return l.f.filter(f=>vid||!f.endsWith('.mp4')).map(f=>[c,f])})};
+let selReady=null,selToken=0;
+function updBar(){
+  const n=sel.size,list=selFiles(),b=$('selsend');
+  $('selcount').textContent=`${n} ${n===1?'carta selecionada':'cartas selecionadas'}`;
+  b.disabled=true;selReady=null;$('selmsg').textContent='';
+  if(!n){b.innerHTML=ICON+'<span>Toque nas cartas para selecionar</span>';return}
+  b.innerHTML=ICON+`<span>Preparando ${list.length} arquivos…</span>`;
+  const tk=++selToken;
+  Promise.all(list.map(([c,f])=>asFile(c,f))).then(fs=>{if(tk!==selToken)return;selReady=fs;b.disabled=false;
+    b.querySelector('span').textContent=`Enviar ${fs.length} ${fs.length===1?'arquivo':'arquivos'} no WhatsApp`;
+    if(fs.length>30)$('selmsg').textContent='O WhatsApp pode limitar quantos arquivos vão de uma vez. Se travar, envie em partes.'})
+  .catch(()=>{if(tk===selToken)$('selmsg').textContent='Não consegui carregar algumas fotos. Toque em uma carta de novo.'});
+}
+function setSelMode(on){
+  selMode=on;$('v-estoque').classList.toggle('selmode',on);$('bar').classList.toggle('on',on);
+  $('selbtn').setAttribute('aria-pressed',on);$('selbtn').textContent=on?'Concluir':'Selecionar';
+  if(!on){sel.clear();document.querySelectorAll('.tile.sel').forEach(t=>t.classList.remove('sel'))}
+  updBar();
+}
+$('selbtn').addEventListener('click',()=>setSelMode(!selMode));
+$('withvid').addEventListener('change',updBar);
+$('selclear').addEventListener('click',()=>{sel.clear();document.querySelectorAll('.tile.sel').forEach(t=>t.classList.remove('sel'));updBar()});
+$('selsend').addEventListener('click',async()=>{
+  if(!canFiles){$('selmsg').textContent='Abra o link no Safari ou no Chrome do celular para enviar.';return}
+  if(!selReady)return;
+  try{await navigator.share({files:selReady});$('selmsg').textContent='Escolha o WhatsApp e o contato ou grupo.'}
+  catch(e){$('selmsg').textContent=e.name==='AbortError'?'':'O envio não abriu. Tente com menos cartas.'}
+});
+$('selcopy').addEventListener('click',async()=>{
+  if(!sel.size){$('selmsg').textContent='Selecione pelo menos uma carta.';return}
+  const txt=[...sel].map(i=>all[i].l.caption).join('\n\n');
+  try{await navigator.clipboard.writeText(txt);$('selmsg').textContent=`${sel.size} legendas copiadas e marcadas como enviadas.`}
+  catch(e){$('selmsg').textContent='Não consegui copiar as legendas.'}
+  for(const i of sel){const {c}=all[i];const s=getSent(c);s.add(all[i].id);try{localStorage.setItem(sentKey(c),JSON.stringify([...s]))}catch(e){}}
+  renderGrid();
+});
 function openSheet(x){
   cur=x;files=null;const {c,l}=x;
   $('sgal').innerHTML=l.f.length?l.f.map(f=>f.endsWith('.mp4')
