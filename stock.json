@@ -1126,8 +1126,13 @@
 "flag": "🇺🇸",
 "price": "R$ 1.850",
 "lang": "Inglês",
-"thumb": "",
-"media": []
+"thumb": "admin/produtos/thumb/ancient_mew_1.jpg",
+"media": [
+"admin/produtos/img/ancient_mew_1.jpg",
+"admin/produtos/img/ancient_mew_2.jpg",
+"admin/produtos/img/ancient_mew_3.jpg",
+"admin/produtos/img/ancient_mew_4.jpg"
+]
 },
 {
 "id": "prod-booster-hidden-fates",

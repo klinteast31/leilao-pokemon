@@ -8,7 +8,13 @@
   ],
   "cond": "MINT",
   "flag": "🇺🇸",
-  "price": "R$ 1.850"
+  "price": "R$ 1.850",
+  "f": [
+   "ancient_mew_1.jpg",
+   "ancient_mew_2.jpg",
+   "ancient_mew_3.jpg",
+   "ancient_mew_4.jpg"
+  ]
  },
  {
   "id": "prod-booster-hidden-fates",
