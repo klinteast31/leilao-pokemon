@@ -77,6 +77,20 @@ main{padding:14px max(4vw,14px) 40px;display:grid;gap:10px;grid-template-columns
 .gal.on{display:flex}
 .gal img,.gal video{height:150px;border-radius:8px;scroll-snap-align:start;flex:none}
 </style>
+<style>
+.search{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px max(4vw,14px);border-bottom:1px solid #ffffff1a}
+.sbox{max-width:1240px;margin:0 auto;display:flex;gap:8px;align-items:center}
+.sbox input{flex:1;min-height:46px;border-radius:12px;border:1px solid #ffffff33;background:var(--panel);color:var(--ink);font:16px Inter,sans-serif;padding:0 14px}
+.sbox input:focus{outline:3px solid var(--yel);outline-offset:1px}
+.sbox button{min-height:46px;padding:0 14px;border:1px solid #ffffff33;border-radius:12px;background:transparent;font-size:14px;font-weight:600}
+.scount{max-width:1240px;margin:6px auto 0;font-size:13px;color:var(--mute);min-height:1em}
+.lot.hide{display:none}
+.sbox input::-webkit-search-cancel-button{display:none}
+</style>
+<div class="search" role="search">
+  <div class="sbox"><input id="q" type="search" placeholder="Pesquisar carta: nome, set, condição…" autocomplete="off" enterkeyhint="search" aria-label="Pesquisar carta"><button id="qclear" type="button" hidden>Limpar</button></div>
+  <p class="scount" id="qcount"></p>
+</div>
 <main id="lots" aria-live="polite"></main>
 
 <script>
@@ -135,6 +149,20 @@ fetch('lots.json').then(r=>r.json()).then(lots=>{
   };
   const mark=(l,on)=>{const id=l.title+'|'+l.n;on?sent.add(id):sent.delete(id);store();paint()};
   paint();
+  const q=document.getElementById('q'),qc=document.getElementById('qcount'),qx=document.getElementById('qclear');
+  const norm=s=>String(s||'').replace(/δ/g,' delta ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const hay={};lots.forEach(l=>hay[l.n]=norm([l.title,l.cond,l.liga,l.lance,'lote '+l.n,l.flag==='🇯🇵'?'japonesa japones jp':l.flag==='🇧🇷'?'brasileira portugues br':'ingles'].join(' ')));
+  const filt=()=>{
+    const words=norm(q.value).split(' ').filter(Boolean);let k=0;
+    for(const l of lots){const ok=words.every(w=>hay[l.n].includes(w));if(ok)k++;document.getElementById('lote-'+l.n).classList.toggle('hide',!ok)}
+    qx.hidden=!q.value;
+    qc.textContent=!words.length?'':k?`${k} ${k>1?'cartas encontradas':'carta encontrada'}`:'Nenhuma carta encontrada.';
+    try{history.replaceState(null,'',words.length?'#'+encodeURIComponent(q.value):location.pathname)}catch(e){}
+  };
+  q.addEventListener('input',filt);
+  q.addEventListener('keydown',e=>{if(e.key==='Enter')q.blur()});
+  qx.addEventListener('click',()=>{q.value='';filt();q.focus()});
+  try{const h=decodeURIComponent(location.hash.slice(1));if(h&&!h.startsWith('lote-')){q.value=h;filt()}}catch(e){}
   let armed=false;
   reset.addEventListener('click',()=>{
     if(!armed){armed=true;reset.textContent='Toque de novo para limpar';setTimeout(()=>{armed=false;reset.textContent='Limpar marcações'},3000);return}
