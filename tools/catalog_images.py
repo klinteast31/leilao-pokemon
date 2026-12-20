@@ -1,4 +1,4 @@
-"""Gera as imagens do catálogo (6 cartas por imagem, 1080x1350) a partir da loja.
+"""Gera as imagens do catálogo (12 cartas por imagem, 1080x1350) a partir da loja.
 
 Uso: python3 tools/catalog_images.py overrides.json saida/ [max]
 overrides.json = o campo "cards" de /api/cards/ (vendidas e preços editados).
@@ -17,8 +17,9 @@ LANG = {'Inglês': 'EN', 'Japonês': 'JP', 'Português': 'PT'}
 P = '/usr/share/fonts/truetype/google-fonts/'
 I = '/usr/share/fonts/opentype/inter/'
 F = lambda f, s: ImageFont.truetype(f, s)
-TITLE, NAME, PRICE = F(P + 'Poppins-Bold.ttf', 54), F(I + 'InterDisplay-Bold.otf', 28), F(P + 'Poppins-Bold.ttf', 34)
-SUB, SMALL, BADGE = F(I + 'Inter-Medium.otf', 24), F(I + 'Inter-Medium.otf', 20), F(I + 'Inter-ExtraBold.otf', 21)
+TITLE, NAME, PRICE = F(P + 'Poppins-Bold.ttf', 46), F(I + 'InterDisplay-Bold.otf', 23), F(P + 'Poppins-Bold.ttf', 27)
+SUB, SMALL, BADGE = F(I + 'Inter-Medium.otf', 21), F(I + 'Inter-Medium.otf', 17), F(I + 'Inter-ExtraBold.otf', 17)
+FOOT = F(I + 'Inter-Medium.otf', 20)
 
 def num(p): return int(re.sub(r'\D', '', p or '') or 0)
 
@@ -54,18 +55,18 @@ def background(page, pages, logo, title):
     glow = glow.filter(ImageFilter.GaussianBlur(30)).resize((W, H), Image.BILINEAR)
     im = Image.composite(Image.new('RGB', (W, H), PINK), im, glow)
     d = ImageDraw.Draw(im)
-    lg = logo.resize((int(logo.width * 84 / logo.height), 84), Image.LANCZOS)
-    im.paste(lg, ((W - lg.width) // 2, 28), lg)
+    lg = logo.resize((int(logo.width * 64 / logo.height), 64), Image.LANCZOS)
+    im.paste(lg, ((W - lg.width) // 2, 22), lg)
     tw = d.textlength(title, font=TITLE)
-    d.text(((W - tw) / 2, 112), title, font=TITLE, fill=PINK2)
+    d.text(((W - tw) / 2, 88), title, font=TITLE, fill=PINK2)
     sub = 'Cartas vintage à pronta entrega'
-    d.text(((W - d.textlength(sub, font=SUB)) / 2, 184), sub, font=SUB, fill=MUTE)
+    d.text(((W - d.textlength(sub, font=SUB)) / 2, 146), sub, font=SUB, fill=MUTE)
     pg = f'{page}/{pages}'
-    d.text((W - 48 - d.textlength(pg, font=SMALL), 48), pg, font=SMALL, fill=MUTE)
-    d.line((48, H - 78, W - 48, H - 78), fill=(255, 95, 168, 90), width=2)
-    d.text((48, H - 60), 'theexfactory.vercel.app', font=SMALL, fill=INK)
+    d.text((W - 40 - d.textlength(pg, font=FOOT), 40), pg, font=FOOT, fill=MUTE)
+    d.line((40, H - 70, W - 40, H - 70), fill=(255, 95, 168, 90), width=2)
+    d.text((40, H - 52), 'theexfactory.vercel.app', font=FOOT, fill=INK)
     wa = 'WhatsApp (11) 99507-3010'
-    d.text((W - 48 - d.textlength(wa, font=SMALL), H - 60), wa, font=SMALL, fill=INK)
+    d.text((W - 40 - d.textlength(wa, font=FOOT), H - 52), wa, font=FOOT, fill=INK)
     return im
 
 def cell(im, c, x, y, cw, ph):
@@ -76,22 +77,22 @@ def cell(im, c, x, y, cw, ph):
     else:
         photo = Image.new('RGB', (cw, ph), (52, 32, 107))
         ImageDraw.Draw(photo).text((cw / 2, ph / 2), 'Foto em breve', font=SMALL, fill=MUTE, anchor='mm')
-    ring = Image.new('RGB', (cw + 6, ph + 6), PINK)
-    im.paste(rounded(ring, 18), (x - 3, y - 3), rounded(ring, 18))
-    ph_r = rounded(photo, 16); im.paste(ph_r, (x, y), ph_r)
+    ring = rounded(Image.new('RGB', (cw + 4, ph + 4), PINK), 14)
+    im.paste(ring, (x - 2, y - 2), ring)
+    ph_r = rounded(photo, 12); im.paste(ph_r, (x, y), ph_r)
     d = ImageDraw.Draw(im)
     cc = cond_color(c['cond'])
     l, t, r, b = d.textbbox((0, 0), c['cond'], font=BADGE); bh = b - t + 10
-    pill(d, (x + 10, y + ph - bh - 10), c['cond'], BADGE, cc, (23, 10, 51))
+    pill(d, (x + 8, y + ph - bh - 8), c['cond'], BADGE, cc, (23, 10, 51), pad=(9, 5))
     lg = LANG.get(c['lang'], '')
     if lg:
         tw = d.textlength(lg, font=BADGE)
-        pill(d, (x + cw - tw - 24 - 10, y + 10), lg, BADGE, (23, 10, 51), INK)
-    ty = y + ph + 14
+        pill(d, (x + cw - tw - 18 - 8, y + 8), lg, BADGE, (23, 10, 51), INK, pad=(9, 5))
+    ty = y + ph + 10
     d.text((x, ty), fit(d, c['name'], NAME, cw), font=NAME, fill=INK)
     meta = c['set'] + (' · ' + ', '.join(c['tags']) if c.get('tags') else '')
-    d.text((x, ty + 40), fit(d, meta, SMALL, cw), font=SMALL, fill=MUTE)
-    d.text((x, ty + 68), c['price'], font=PRICE, fill=PINK)
+    d.text((x, ty + 30), fit(d, meta, SMALL, cw), font=SMALL, fill=MUTE)
+    d.text((x, ty + 53), c['price'], font=PRICE, fill=PINK)
 
 def main():
     ov = json.load(open(sys.argv[1])); out = Path(sys.argv[2]); mx = int(sys.argv[3]) if len(sys.argv) > 3 else 500
@@ -103,21 +104,26 @@ def main():
         c = {**c, **{k: e[k] for k in ('name', 'set', 'cond', 'price') if e.get(k)}}
         if num(c['price']) < mx: cards.append(c)
     cards.sort(key=lambda c: (-num(c['price']), c['name']))
-    per = 6; pages = math.ceil(len(cards) / per)
-    sizes = [len(cards) // pages + (1 if i < len(cards) % pages else 0) for i in range(pages)]
+    per, cols, rows = 12, 4, 3
+    pages = math.ceil(len(cards) / per)
+    sizes = [min(per, len(cards) - i * per) for i in range(pages)]
     logo = Image.open(ROOT / 'logo.png').convert('RGBA')
-    cw, gap, ph = 304, 36, 360
-    x0 = (W - 3 * cw - 2 * gap) // 2
-    rows_y = [244, 244 + ph + 124 + 30]
+    gap, gy, tx = 20, 24, 92
+    cw = (W - 2 * 40 - (cols - 1) * gap) // cols
+    top, bottom = 194, H - 88
+    ph = (bottom - top - rows * tx - (rows - 1) * gy) // rows
+    x0 = (W - cols * cw - (cols - 1) * gap) // 2
     i = 0
     for p, n in enumerate(sizes, 1):
         im = background(p, pages, logo, f'Abaixo de R$ {mx}')
         chunk = cards[i:i + n]; i += n
-        for r in range(2):
-            row = chunk[r * 3:r * 3 + 3]
-            off = x0 + (3 - len(row)) * (cw + gap) // 2
+        nr = math.ceil(n / cols)
+        y0 = top + (rows - nr) * (ph + tx + gy) // 2
+        for r in range(nr):
+            row = chunk[r * cols:(r + 1) * cols]
+            off = x0 + (cols - len(row)) * (cw + gap) // 2
             for k, c in enumerate(row):
-                cell(im, c, off + k * (cw + gap), rows_y[r], cw, ph)
+                cell(im, c, off + k * (cw + gap), y0 + r * (ph + tx + gy), cw, ph)
         im.save(out / f'Catalogo abaixo de 500 - {p} de {pages}.jpg', quality=90)
     print(len(cards), 'cartas em', pages, 'imagens', sizes)
 
