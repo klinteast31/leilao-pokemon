@@ -8,5 +8,13 @@
   "slug": "leilao-2",
   "name": "Leilão 2",
   "desc": "Cartas da era Wizards e Neo"
+ },
+ {
+  "slug": "abaixo-500",
+  "name": "Abaixo de R$ 500",
+  "desc": "Cartas à venda por menos de R$ 500, atualizado com os preços e vendas da loja",
+  "filter": {
+   "max": 500
+  }
  }
 ]
